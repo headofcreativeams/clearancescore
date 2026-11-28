@@ -3,11 +3,6 @@
   "caseLaw": [],
   "news": [
     {
-      "title": "Google AI Releases Veo 3.1 Lite: Giving Developers Low Cost High Speed Video Generation via The Gemini API - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnpTUDhETFN0Y3lmdnNEYm1wcGhteFBLTXFmakdwM3gydm10bGtTS01pc05vcGlxTnV3alJveFBuY2ppbHI5YVZ6NEpWMW4xZ09VSm51OUdqNDJwcWZEVTN1QnlfU2M0eHdZd0dLQVRIbVJwc1dZNzBGV1hBMkNhOF9rTHlDa0F1RVIxUzlicy00ZGUzNE9LUUhUbm1BUElxTVAtdDAwaVZiMWd1ZnlZeGxtcVFiazJWbXNMdmx4N0pvbE85cEZSNzlPMDR3ZTR1SUp3SU5rNEtTZUdGMHpF0gHfAUFVX3lxTFAyelNQOERMU3RjeWZ2c0RibXBwaG14UEtNcWZqR3AzeDJ2bXRsa1NLTWlzTm9waXFOdXdqUm94UG5jamlscjlhVno0SlYxbjFnT1VKbnU5R2o0MnBxZkRVM3VCeV9TYzR4d1l3R0tBVEhtUnBzV1k3MEZXWEEyQ2E4X2tMeUNrQXVFUjFTOWJzLTRkZTM0T0tRSFRubUFQSXFNUC10MDBpVmIxZ3VmeVl4bG1xUWJrMlZtc0x2bHg3Sm9sTzlwRlI3OU8wNHdlNHVJSndJTms0S1NlR0YwekU?oc=5",
-      "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT"
-    },
-    {
       "title": "The Best AI Video Generators of 2025: A Comparison of Sora 2, Veo 3.1, PixVerse, Hailuo, and Grok - Fello AI",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU01HWXphQVVUa0lmNmhPSkJTZXlnZGtwd05XVDZaSzI5VmJCREkxMmw5dnNYb3BtWk1rYXpod2t4bUpYYXpOS0d2TjcwaDJ3ZXJKSWNib2Y3Z0N2c1lqeDM5N2JWajdldG1Dd1lfTzNjZ3ZUVGFtQkhINDU5RGQzNE5HelE5Sklra3hJRWZQM0ZzMlA3WVJZczZlWXlEbkJLRlZTTklqWHVFRnhSVVItWg?oc=5",
       "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT"
@@ -18,14 +13,19 @@
       "pubDate": "Wed, 15 Oct 2025 07:00:00 GMT"
     },
     {
-      "title": "Google releases new AI video model Veo 3.1 in Flow and API: what it means for enterprises - VentureBeat",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzZ0YUN1X0ZVUkhTZlloVGVLaUNnTTJpbS1MZzRmb292azVQNDdYWHlJekJtSFRUWjRDcUFXYnZscVhkeVZCQ1pFVF9feGZsYUZVZTlGUTcxVHlfQzQxSmhsY3VjNFhkVktwVTdTdVJ1WTNiV2VnUE10LWFXa0VZdDhycFNtVm1mczdxMldZQmVLdFF0QUdaOUt2V2doX1g4RFJBLS1kakxWbl9qLUhxTw?oc=5",
-      "pubDate": "Wed, 15 Oct 2025 07:00:00 GMT"
+      "title": "Google AI Releases Veo 3.1 Lite: Giving Developers Low Cost High Speed Video Generation via The Gemini API - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnpTUDhETFN0Y3lmdnNEYm1wcGhteFBLTXFmakdwM3gydm10bGtTS01pc05vcGlxTnV3alJveFBuY2ppbHI5YVZ6NEpWMW4xZ09VSm51OUdqNDJwcWZEVTN1QnlfU2M0eHdZd0dLQVRIbVJwc1dZNzBGV1hBMkNhOF9rTHlDa0F1RVIxUzlicy00ZGUzNE9LUUhUbm1BUElxTVAtdDAwaVZiMWd1ZnlZeGxtcVFiazJWbXNMdmx4N0pvbE85cEZSNzlPMDR3ZTR1SUp3SU5rNEtTZUdGMHpF0gHfAUFVX3lxTFAyelNQOERMU3RjeWZ2c0RibXBwaG14UEtNcWZqR3AzeDJ2bXRsa1NLTWlzTm9waXFOdXdqUm94UG5jamlscjlhVno0SlYxbjFnT1VKbnU5R2o0MnBxZkRVM3VCeV9TYzR4d1l3R0tBVEhtUnBzV1k3MEZXWEEyQ2E4X2tMeUNrQXVFUjFTOWJzLTRkZTM0T0tRSFRubUFQSXFNUC10MDBpVmIxZ3VmeVl4bG1xUWJrMlZtc0x2bHg3Sm9sTzlwRlI3OU8wNHdlNHVJSndJTms0S1NlR0YwekU?oc=5",
+      "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT"
     },
     {
       "title": "Google's Veo 3.1 Lite cuts video generation costs by more than half - the-decoder.com",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXQ1dHVrUndEU090eERLaTFmbGJLbDhENEgzV0FyT284dVB5VXRyOTFScXhJcXVKaDRRZVhpNEdsd1pxaV9XbnBzYzQybGt3dmtxNDJKOEd4OEZkM2Y4SmFiODJLaG5LWEJxelZpSmx0MWdVRThNTlRWVjBrbHNpYmJXUUdDWVRlYWtfa09UX2tHSENQbHc?oc=5",
       "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Google releases new AI video model Veo 3.1 in Flow and API: what it means for enterprises - VentureBeat",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzZ0YUN1X0ZVUkhTZlloVGVLaUNnTTJpbS1MZzRmb292azVQNDdYWHlJekJtSFRUWjRDcUFXYnZscVhkeVZCQ1pFVF9feGZsYUZVZTlGUTcxVHlfQzQxSmhsY3VjNFhkVktwVTdTdVJ1WTNiV2VnUE10LWFXa0VZdDhycFNtVm1mczdxMldZQmVLdFF0QUdaOUt2V2doX1g4RFJBLS1kakxWbl9qLUhxTw?oc=5",
+      "pubDate": "Wed, 15 Oct 2025 07:00:00 GMT"
     },
     {
       "title": "Google Launches Veo 3.1 with Granular Editing, Rich Audio, and True-to-Life Visuals - SQ Magazine",
@@ -43,7 +43,7 @@
       "pubDate": "Fri, 03 Apr 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1795868659267,
+  "fetchedAt": 1795897681098,
   "errors": [
     {
       "source": "CourtListener",

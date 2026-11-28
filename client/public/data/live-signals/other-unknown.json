@@ -13,11 +13,6 @@
       "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Melanie Mitchell: The Dangerous Unknowns at the Heart of LLMs - The Yale Review",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IdkRSeUgzQzNjNTE0TnBtakRzWUtLNGJtTnRQQ1dQYUJVRmJZeVBEc3RUeHN6MVVNM0NTalF0SVhsMnhJUFRTYURpNkhDX0xSU2lqanBvRTh0WHpLclJuY21hSTFKUWRleTFicW5reXVqQVNqY1E?oc=5",
-      "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
-    },
-    {
       "title": "AI Bots Stole My Music - Philadelphia Magazine",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83amtXVXl2eFlBT25XaFJ4ak1wR2cwS1ZHVm93bDVTVW8tZU1oVHhoM2phZWV5QThMVm9UaFhMbllOZ251a3dwOXVyVHk1dE1tcDVtMGJiZnJwdFdsRnMweGxLT0pPanFhYWNRNWkzeTMtcUFfVzIyOElfWDl2dUk?oc=5",
       "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT"
@@ -33,6 +28,11 @@
       "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT"
     },
     {
+      "title": "Melanie Mitchell: The Dangerous Unknowns at the Heart of LLMs - The Yale Review",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IdkRSeUgzQzNjNTE0TnBtakRzWUtLNGJtTnRQQ1dQYUJVRmJZeVBEc3RUeHN6MVVNM0NTalF0SVhsMnhJUFRTYURpNkhDX0xSU2lqanBvRTh0WHpLclJuY21hSTFKUWRleTFicW5reXVqQVNqY1E?oc=5",
+      "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
+    },
+    {
       "title": "After the Cancellation of ‘Call Me, I'll Hide the Body,’ What Comes Next? - Publishers Weekly",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdENnbVVFMjQ5Qnk1WHkzcnhvYU1idlJWUlBuVlI1VE5wLUp4cjhfZ0pjOTFDLWgxNFhBTDZHWFNOVmtsVFNnSzhvcVVCUllnQnpYUzladlFuM010S1Y5Zlh3MjZQZGkzZE9LRHlhY3laZzcyb2Mwa2tZRVQwS2h0WXFrY19yN2UybWpSYzJFMEVxTmwweWg1ZmVXWlRwRHh0cXVySFJhU0hJWGh0Vll4ako2R0JjbGNkTGdnV244VXEtcXZNVW16ekxsdnFGczl6RXVVWFZnLWY0YlBaMVZQY1JBMFBDREEwc3ZYM21sazZMRHBv?oc=5",
       "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
@@ -43,7 +43,7 @@
       "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1795868660002,
+  "fetchedAt": 1795897681922,
   "errors": [
     {
       "source": "CourtListener",
