@@ -28,14 +28,14 @@
       "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Adobe Firefly Launches AI Music, Voiceover and Sound Effects Generators - RouteNote",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0ltNXZONlp2S201THUzVExHSHk1eEFUaWwxX2xCNms0M0JlS3JHTTl5bG5DNklFbUFNUFliZkFuVmJZMVBkV3l0a1lIRTMtQ0ZNYjRSamU4cC1lQXBqekxoVDVvVTh6X3REallwOE5COWYwYWcwaFVJVUFtYkxJdzE3OUduRS0wVVE1Z1Y5S2dQQXFLcVJ0aGhGUTJuQnpn?oc=5",
-      "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
-    },
-    {
       "title": "Adobe sued for trademark infringement over 'Foundry' AI tool - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGV4Q21QanJRZ1ZuS0pMbEFEWTRlOXFGYm1QWlVzdENzVW05NTk0TnNJZkxrcFh5cUVqUWVCWDMtTGdPUEM5YUhLMF9VTkdrU2F4SVhfel9IYUJEdktMNVFtdGJZalptWmVuckp5Y1RlcnJjTllvckxKTVRoT05acEZOalZJRUc2QTBRaUFHancxbEpfaWRPNWN1cmNLNkZlZEtSdmloTTZpZ0U?oc=5",
       "pubDate": "Thu, 12 Mar 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Adobe Firefly Launches AI Music, Voiceover and Sound Effects Generators - RouteNote",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0ltNXZONlp2S201THUzVExHSHk1eEFUaWwxX2xCNms0M0JlS3JHTTl5bG5DNklFbUFNUFliZkFuVmJZMVBkV3l0a1lIRTMtQ0ZNYjRSamU4cC1lQXBqekxoVDVvVTh6X3REallwOE5COWYwYWcwaFVJVUFtYkxJdzE3OUduRS0wVVE1Z1Y5S2dQQXFLcVJ0aGhGUTJuQnpn?oc=5",
+      "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
     },
     {
       "title": "He Tried to Stop Adobe From Training its AI on His Photo Library – He Lost - PetaPixel",
@@ -43,11 +43,11 @@
       "pubDate": "Wed, 11 Mar 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1795897680031,
+  "fetchedAt": 1795915922780,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 405"
+      "message": "HTTP 401"
     }
   ]
 }

@@ -18,14 +18,14 @@
       "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Deepfake CSAM lawsuit against xAI, Grok expands - CyberScoop",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNelJfZElLMFIzSjNmdjJZRVVobE5VR0VjUjNKQUJvYkhEWnhSTjRGZ1kyYUE0NkI3bGd0bklXNnFUTnVGS0NDc2VrcldCd3FJblQwT0ZaWjdjbzlBSFBjM2paSy1zaTdLeHVXVXVHcWxiY1FrOXdUWWpNU0JHWDNRNQ?oc=5",
-      "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT"
-    },
-    {
       "title": "Stability AI, maker of image generator Stable Diffusion, raises $76 million in fresh funding - TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0FKNHdfM3BRWkVEUHUzX04tSXdiRzF6N3pyNnJwT2ZFZEJLVkNUcllnYXNXZlBINlZNdDN5bTNsVi16ZGZpMUx5VFRhUlZYSkw1Smstb3VVNGRNSTk1b2VVYXBtMXdfYTI1RE5sby1OZkxfYWM3eS1HWGgzTGd5bWZkdTY1YmRFMWRJRjh3ekZtLTVWWFdIMkFaTDJFbkVmRktXMzhXSGs4b3JHUDdDZ0loa0Z6Nm1FMkluQmdKWGJHdw?oc=5",
       "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Deepfake CSAM lawsuit against xAI, Grok expands - CyberScoop",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNelJfZElLMFIzSjNmdjJZRVVobE5VR0VjUjNKQUJvYkhEWnhSTjRGZ1kyYUE0NkI3bGd0bklXNnFUTnVGS0NDc2VrcldCd3FJblQwT0ZaWjdjbzlBSFBjM2paSy1zaTdLeHVXVXVHcWxiY1FrOXdUWWpNU0JHWDNRNQ?oc=5",
+      "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT"
     },
     {
       "title": "Getty v Stability AI appeal: BPI backs Getty in UK court - Resultsense",
@@ -38,16 +38,16 @@
       "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "AI’s attribution problem gets worse as models scale - Computerworld",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0xxaDBzVE5JdXZtY1d1QTlsZzJwLW5RQWJOWTFIazV5ODA5eEZCOGZVNHVzaEdhNWRWdndFVURfWml2d0d4dEgzbHVNdno2RVdfbUxlQ01VcUlOVUVjQXpaWEQ0cklKMEwtZTRnb2pxMElucHkwSFVFZThzRmJ2TFF3TkhhQ3RtR2llV2xOc3A2aWkzTDdjWU5TR0w2aXpFNWdR?oc=5",
-      "pubDate": "Tue, 18 Aug 2026 07:00:00 GMT"
+      "title": "Two AI copyright cases, two very different outcomes – here’s why - The Conversation",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUI1WUktTUdXaVk5NTR4Sk5xUjJJNGRQWlJGb0d5eGM0OHVjci10Nm5ZUHhrN1ZkYzFfSnB4Q0taODgzd2FLZTFaOU5xdlBxWFFkMjNvSk5tcTVHdFVMV2dCWndCMnotS3RTbi1OQUk5QlpTSTJpVXFYZ2J0bFZEYWtMZWM3QjJrbkd6ZnFoS2oxcnNRdmRXNHBWTQ?oc=5",
+      "pubDate": "Mon, 01 Dec 2025 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1795897680605,
+  "fetchedAt": 1795915923243,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 405"
+      "message": "HTTP 401"
     }
   ]
 }
