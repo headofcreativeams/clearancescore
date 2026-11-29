@@ -3,6 +3,11 @@
   "caseLaw": [],
   "news": [
     {
+      "title": "Midjourney will \"find you and collect that money\" if you infringe any IP with v6 - the-decoder.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYjEzTV9FYmN3S3BpbDdJc3l5eTVyaWJUYWNGdVZ3MDUxMlFBbzl2dEpZU2VaZHJMcnZ0VUpkemQ4ajItZmFjUmZwemtENnFDc3F6SVFiYVh1RjVSOFNnOVVDdzlpNHdPRlF2Wk94UmhxalhqNVljeGlDZXNWT0REaUlfc0ZVNUp6WHpINlVWQjlWRDc3WXVKaFBYeGY2ZTNPbFhzUmJ3?oc=5",
+      "pubDate": "Tue, 26 Dec 2023 08:00:00 GMT"
+    },
+    {
       "title": "Generative AI Has a Visual Plagiarism Problem - IEEE Spectrum",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tclVrUEVCVVNCUTZyUlNrdXpVT0U3ck1Sd2VJLTdwbVV0M0Q3QzgtbGtNckRFWlB2dmEyelExRmN6cXJndWJzNXFFQV9WZVl5clhILW4yUXQyUQ?oc=5",
       "pubDate": "Sat, 06 Jan 2024 15:04:37 GMT"
@@ -36,14 +41,9 @@
       "title": "Major Studios Sue AI Company Midjourney Over Copyright Claims - No Film School",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTOExNdFQ3N0tsR3R4cC11RVVOeU1SdFhsRkw0UE5zc1NLQ2JKUS1rM3YwemVBYllCcjM1Q2xoUFdPWW5DY3ViWDJ6SGxjNVVjUkN1QXpZM3A4RmVLZ242a1FyYw?oc=5",
       "pubDate": "Wed, 11 Jun 2025 07:00:00 GMT"
-    },
-    {
-      "title": "Midjourney Announces AI Text-to-Video Generator to Be Released Soon - No Film School",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NZmFVb3BuSWctazVuS19BOUdqcDF4TzE1MHhQVEVrdzlmRjA5Uk9mSGhHR21sWkhEQy1sbkRJaEVfOTlRZFBBWG0zaDVhTkZoUkJjclU4c0RaT1htdFE?oc=5",
-      "pubDate": "Tue, 16 Jan 2024 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1795915922063,
+  "fetchedAt": 1795944511401,
   "errors": [
     {
       "source": "CourtListener",
