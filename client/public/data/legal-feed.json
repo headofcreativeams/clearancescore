@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "gnews-ai-insurance-1-aHR0cHM6Ly9uZXdz",
+      "title": "AI laggards face higher costs, slower claims - Insurance Business",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRnpaTVRfc29IRC1NMVdySTl2YVJiYmYtR3dBaFZoNTlCcjRZMnFKU3NIWDdIa0VFb0ZzMENkYnBBNGg1N1Z0Um9rWk9XMWhfb1FKLW5kSXJva2lVLXV6YjNnWHpvUDlUVVY4Q3NZY01qSENnUklUUkFrTmV2ZERLS0pYTXpWbi1wNVdnSS1VOERId3hPRUhCUDZCMXJUbkFBQVY0WlV6ZDBSZw?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Tue, 01 Dec 2026 10:09:40 GMT"
+    },
+    {
+      "id": "gnews-ai-copyright-10-aHR0cHM6Ly9uZXdz",
+      "title": "KBS, MBC and SBS-Naver AI news training copyright lawsuit ruling set for Feb. 4 - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDQ3eFJucGFnU1JXclpyLVNHNG1jWUZxVEtPV0k4Q25BUWZHeEdHVDNWNDBSX1N3N3JEOFdPT2lLWTRGS2NZWklqV1I2S3NfX1hyb2dZaS1ZeUJXYUtRVEFwOGtZdF9ZQjBHNEstd3ZsUjFfV2prZkJtZWVBc3l0dDRfdzQ5Znl6N05zYzl6Q0hLNkI5aHdSNUxxcE1hRnk5MHU3TlZPMHJkbDJOZ3NPVXFfMFVmR0s4b1NxcGhXS1N6bnhFdkE?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Tue, 01 Dec 2026 08:35:59 GMT"
+    },
+    {
+      "id": "gnews-ai-insurance-0-aHR0cHM6Ly9uZXdz",
+      "title": "AI underwriting raises risks for business insurance - NJBIZ",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8zamV1MmJkUGRWcWxIb1M4YmlNQWNDdThXT2hteHhJdV9xZWpyenZ3cWpxeWluRGJibHFGTVp1UE0?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Tue, 01 Dec 2026 00:30:44 GMT"
+    },
+    {
       "id": "ipwatchdog-0-aHR0cHM6Ly9pcHdh",
       "title": "What is a Patent Thicket, Really?",
       "link": "https://ipwatchdog.com/2026/11/30/what-is-a-patent-thicket-really/",
@@ -9,12 +33,12 @@
       "pubDate": "Mon, 30 Nov 2026 21:15:33 +0000"
     },
     {
-      "id": "gnews-ai-insurance-1-aHR0cHM6Ly9uZXdz",
-      "title": "AI can make insurance cheaper, but 99% accuracy won't cut it - Insurance Business",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaTlKMkZid0dKOGRSbmp6WTBMUVBBZDhkajcyQk9sZldUN2lvQlU2d0xoMEpmckxZR090T3lJbHV6RWwwOHFkZWQ0Tm50T0VEY3hHTFh4eHZOVHExWlp0ZlE4SVN5MWxwTkZ2WERqMDdNckNQWVpOMkFVMUJsUTd1aS0xNWNlUHcyR1pBdXBzN2RMeHN1cW9ySFo5Wm1aazluanFWZWpuZXlfdUNxSk95djFxR21Xdmd0Tm0wWTZIVEhlME0?oc=5",
+      "id": "gnews-ai-insurance-8-aHR0cHM6Ly9uZXdz",
+      "title": "AI insurance risks: Coverage and claims when AI goes rogue - Browne Jacobson",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qSG9hSUltcTd5bmtwclM1VFFtbDEzd05HSy1NQUFHNnNVQi1GYktoMWl1em5ial9vZ0h2MDdtekJENTNOcHdGck5XRDVoenZqcFNsVUI3M3QtNTFDM18xcUcyV0JsQXowRzdnX3YxVi1sR1Utb25Vc3d3NGFTaWc?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
-      "pubDate": "Mon, 30 Nov 2026 16:31:38 GMT"
+      "pubDate": "Mon, 30 Nov 2026 14:23:09 GMT"
     },
     {
       "id": "ipwatchdog-1-aHR0cHM6Ly9pcHdh",
@@ -25,20 +49,12 @@
       "pubDate": "Mon, 30 Nov 2026 14:15:15 +0000"
     },
     {
-      "id": "gnews-ai-insurance-0-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-2-aHR0cHM6Ly9uZXdz",
       "title": "Lloyd’s to Test AI Liability Exposure With Extreme Disaster Scenario in 2027 - Program Business",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUhkbGw1a29tcGdaY19fdFdqeWtHVEY4a24xc3NhcmswQnk5NXFCVDZIcVp2WDZtRTA1VDZ4Mnc4djV5WHczSFZPenBERFRISXQ4UUt0NjJMcVdQLU1wellPdUNuY0pEZzhSQTBwVTkzWl9vNGUwN2tWal9kS2tEY0F2eGt2Z0hfMG5MT25yanN1OFFlRll4cm9rQ3VIRmhSY29Ld0t0aUVBbG0wcGc?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
       "pubDate": "Mon, 30 Nov 2026 14:06:45 GMT"
-    },
-    {
-      "id": "gnews-ai-insurance-11-aHR0cHM6Ly9uZXdz",
-      "title": "Insurance Times unveils AI Claims Report 2026/27 in partnership with RDT - Insurance Times",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGszQ0ZnbDZhM0c2clV1eGZrM25aVkVVOHlDYldDQkxlc3lGMFpVdVdIQ29lWkZ1cjc5dzlnV08wQjhRUE9qZ0dtQkRFUm9oZENpU0tCNnl5bERheGNsRzVPOFhKRmhVa2JKd1ZOLTNIVGRrOWRKMk1SYUNHM0NzU3NQbHFTYXJFOE9KS1JaXzN4emtZQzdjOWJBdmNhQkY1WFdIWVZyRzR1YUNVazNSUVhUWXk5WkJNcTBTTzRNbTVTczBs?oc=5",
-      "sourceLabel": "Google News — AI liability insurance",
-      "sourceId": "gnews-ai-insurance",
-      "pubDate": "Mon, 30 Nov 2026 13:00:00 GMT"
     },
     {
       "id": "ipwatchdog-2-aHR0cHM6Ly9pcHdh",
@@ -49,28 +65,12 @@
       "pubDate": "Mon, 30 Nov 2026 12:15:28 +0000"
     },
     {
-      "id": "gnews-ai-copyright-3-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-9-aHR0cHM6Ly9uZXdz",
       "title": "ChatGPT maker OpenAI has moved to the Delhi High Court to challenge a finding that could expose AI companies to copyright lawsuits from Indian publishers over AI training, according to a Reuters report. In a filing dated November 21, OpenAI challenged pa - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tN3hrbzZZUlBfNGoyYTBIWWhBNXZiRlRQaEdrUE45RlNNUTh1WWJMcWxNSU5VdDBtNGp5dmNDYjg1bFVUbE1sZEU4ZFRYX084eEE?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
       "sourceId": "gnews-ai-copyright",
       "pubDate": "Mon, 30 Nov 2026 11:49:50 GMT"
-    },
-    {
-      "id": "gnews-ai-copyright-6-aHR0cHM6Ly9uZXdz",
-      "title": "OpenAI Asks Delhi Court to Bar Indian Copyright Claims Over Offshore AI Training - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMSGtGSkFyUkdkS2J6dFl5WWZCcFRWQnJFZGtLR0p1akRzQ1RKRm9RclBONi1hQU9MV0hHakZ0bjRRMmZkUndWbURaZ3JLUGVmZ0l3UEpJNTRyNGlFSVJzQ2FSbWdGVXppQWFZQ0ZONTdWY3NyU3c?oc=5",
-      "sourceLabel": "Google News — AI copyright lawsuits",
-      "sourceId": "gnews-ai-copyright",
-      "pubDate": "Mon, 30 Nov 2026 10:25:00 GMT"
-    },
-    {
-      "id": "gnews-ai-insurance-2-aHR0cHM6Ly9uZXdz",
-      "title": "AI underwriting raises risks for business insurance - NJBIZ",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BcVdlb2VJVkd1bmZiRUpxQ3E5cXdYdm1wRjJZTzdZQzhWTTN3cUpMbXRDVWNCRWdmQ0Zrb2xzMW9CYmdvSTJqSEZmcnJUc3M0THhaSnhtUlVpN0dEVzh2RzFfOGk4djZQcldyZEtkUQ?oc=5",
-      "sourceLabel": "Google News — AI liability insurance",
-      "sourceId": "gnews-ai-insurance",
-      "pubDate": "Mon, 30 Nov 2026 06:34:47 GMT"
     },
     {
       "id": "ipwatchdog-3-aHR0cHM6Ly9pcHdh",
@@ -81,7 +81,7 @@
       "pubDate": "Sun, 29 Nov 2026 17:15:31 +0000"
     },
     {
-      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-7-aHR0cHM6Ly9uZXdz",
       "title": "AI-enabled cyber risks drive changes in cyber insurance coverage - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQk5CTGFCLXJoQmNTXzJ1RnBVbkk1V3M5WFQ3SjJTSkdac2FoTklhT3piZ1N4dWFhNnk3YS13bW9FZnZzUzlYbUhKSDRqV1RlMXNLOHFoNkNyT1Q0LU9rbWYzVmVrV0hkZHh2ZTNTVVQ3OTl3cUNuU1FPSV93eXMzQ0VpbWd2Mm95eV8yVVo1WlJ4cHFjQ1E?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -97,7 +97,7 @@
       "pubDate": "Fri, 27 Nov 2026 17:15:26 +0000"
     },
     {
-      "id": "gnews-ai-insurance-4-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-6-aHR0cHM6Ly9uZXdz",
       "title": "Testudo provides AI agent insurance to AI-native law firm Crosby - Reinsurance News",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWE9URGZSLW1lWDlJMzhWeUFWSWFPZGJJTGxCWWw1RnRrTVdFZlQtWXE2MDQ4SDlMX3hwNzVkR0dUMG4xcm9IcWNhS0JCTC0wUHZRTzgzSlJaTF9TcnRKanVER0hzQU5EenMza3dZNnJLSk5NYkRzRmxOczRjTnZKT0FEeS05LThiTWZ6RHVvYXg2dmFyTS11TmVR?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -113,20 +113,20 @@
       "pubDate": "Fri, 27 Nov 2026 08:22:01 GMT"
     },
     {
-      "id": "gnews-ai-insurance-7-aHR0cHM6Ly9uZXdz",
-      "title": "South Korea Debates Liability as AI Insurance Agents Cancel Policy Riders - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zci1mSXRqZVVXdk5TZ2VXaldBdExEbEl1eEdjTG01YTV6WVN5UEtEd2ZMaTJ3ZVBtUk9xQVpUTEV3eVlEMlVTNGp2ZXBld3lOYnR4UzhiRFp3cHNGSWxxblg2TFotVUh3blgzbEdtMlVWb3hsclE?oc=5",
-      "sourceLabel": "Google News — AI liability insurance",
-      "sourceId": "gnews-ai-insurance",
-      "pubDate": "Fri, 27 Nov 2026 07:06:00 GMT"
-    },
-    {
       "id": "ipwatchdog-5-aHR0cHM6Ly9pcHdh",
       "title": "Gerben IP is Seeking a Trademark Paralegal",
       "link": "https://ipwatchdog.com/2026/11/26/gerben-ip-is-seeking-a-trademark-paralegal/",
       "sourceLabel": "IPWatchdog",
       "sourceId": "ipwatchdog",
       "pubDate": "Thu, 26 Nov 2026 10:15:38 +0000"
+    },
+    {
+      "id": "gnews-ai-insurance-10-aHR0cHM6Ly9uZXdz",
+      "title": "AI Agent Insurance Reaches Law Firms as Testudo Covers Crosby - FinanceX Magazine",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQXV1RW15TjJvMHNhT3lqWDJHa2tfLXNJSENTV3RILXRKbm5oQmxXOGdlV0RqMk5PY2FmQWhVeW5qbVZQOEZKTnBGSkJyWXROWTE4ZnBzYm03c25tdjRZWTk1SWxEMThfeElJQ1lhdFZ6U3Jvdm4tT0Q2aDdfc0xGWnJtNEYzWDVTVnNuaHhpTlFyV2FiWXBkekVMaVAzZGhw?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Thu, 26 Nov 2026 03:23:16 GMT"
     },
     {
       "id": "ipwatchdog-6-aHR0cHM6Ly9pcHdh",
@@ -153,7 +153,7 @@
       "pubDate": "Tue, 24 Nov 2026 21:15:29 +0000"
     },
     {
-      "id": "gnews-genai-litigation-1-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-2-aHR0cHM6Ly9uZXdz",
       "title": "Gapped Deterministic Legal Tech vs. Cloud-Hosted Generative AI: Seven Trade-Offs for Law Firms - Law.com",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRHRDbldJejhDWVY2czJNTGZXX3hjYVFOOVV2WjhiRm9LX19LR0VzaTRwRGY2Z2dkR2ZieW1vQTRZZE5lU3FBVnJQQUVoSG5abWltcERFWGtRVzdHdnQ4d1J0UjZNNEt0c2x4c2U5SG8zbzhPS2N5NWFzc1NJcUdYT3cyYXQwck9YeE96UTVYVlQ0NXBlZk5VWE53N0poaktFMXltclBoczJHblZhNFgyaDFIM2JBLU85R0FmRkxBWHBBM2t2YlZSdWJlVXdrellNSzZNbQ?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -185,6 +185,14 @@
       "pubDate": "Tue, 24 Nov 2026 11:15:57 +0000"
     },
     {
+      "id": "gnews-ai-insurance-3-aHR0cHM6Ly9uZXdz",
+      "title": "AI Liability Insurance Expands as Healthcare Faces New Malpractice Questions - Telehealth.org",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbkZoX3lwZ1ZjWldYS18wdTNMdGFoWnliNkRVdU9EZ2g4RHA5ZkhBelBsRmRNSmpTZHBpVy05N0hvWDJrS3NWNGlOM1l6bWVaNTNBcmZSRXRESmJhVlFBajI2TkJaeUhvWW1nTnRIaWJFOTNsbmIwZ3l0NFlMZmlTY3ozMTBuRjhLbTFqYU1WRHNWR1E0cC1YempwTmhiWVFDel96SlJXVlA?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Tue, 24 Nov 2026 09:00:00 GMT"
+    },
+    {
       "id": "gnews-genai-litigation-7-aHR0cHM6Ly9uZXdz",
       "title": "Privilege in the age of generative AI | Canada | Global law firm - Norton Rose Fulbright",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdUtQYXNDd3dGV1djcTVPRUgxa3I4NmUzTEpMczlTaTMyMXZNWS0yVHIySnZWTzRWTENwY0xSbG1ja3VFUW1sMW51anV2NVZfM2pyWXVBM3lGdWVJcnV3cGdQRlYyYVk1VURUQ0YwVGR2c2trYXhlcnlGTFYxRXoybF9aWjBodV9na0FTYnBnNllQQ1RRb2xlbVY1TGgxYkNyREtzQ08yMklhMUZobUE?oc=5",
@@ -198,10 +206,10 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oWUhBeHdwdmJEQUdab1JSbDJzZ3NDdmZ2SUM5eGx4ZDhBb0JuNUhERnN1ZDFoMk1EZThHOUNEbm9GbmtfT2EyWG42S0ZJRUZDdFF0bVRjOEh6dHVmS0NwbzE2NEpsSG1qS3JsM0hOUQ?oc=5",
       "sourceLabel": "Google News — AI right of publicity",
       "sourceId": "gnews-publicity-ai",
-      "pubDate": "Mon, 23 Nov 2026 13:54:05 GMT"
+      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-genai-litigation-2-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-1-aHR0cHM6Ly9uZXdz",
       "title": "Your expert used AI. Now what? | Legal Loop - NY Daily Record",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORnR6anhUMzNTdzhabTBBVXJyYjNiTHZHZ3g1VWRyWWg3ZXBrWTRTRVNrLUZYZGRPNEN1TXBoYm9RUVJVMkJTUDJIT0JoYUZrcXB0UXlBemdsaDVaUGcxT2dqU2FXMmR6NlhhTDJTT1JUYnRsT1IxSFh5YVdWbTlZU1dFdGkxVnB3?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -217,7 +225,7 @@
       "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-insurance-3-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-4-aHR0cHM6Ly9uZXdz",
       "title": "This Law Firm Just Bought Malpractice Insurance for its A.I. Agents - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXFuOUJSYi1iVEUzaFZ1Yk90dW9TTldVaXpyNXpoUnJqMW9OTEkzZVNOdl9yVFFMTi1Nb1RLSERwLTByY2J4SXlqWVNRY3pfZG50TnZTdzJUN3Z2ZVEzcVFuQ0VNX2pBRWdjaUJMNEJtQUI3NC1nNURiOGMzbEt1V0M1ODlRRE5iTHFVQnJUY2s5YlFhaG45MjdSdDBrR1VYSXFVWnRoWUc?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -225,12 +233,28 @@
       "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-genai-litigation-5-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
+      "title": "Cowbell unveils AI liability insurance for small businesses that deploy AI agents - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcExlLVNfRlNMRTdiUHczTEZPQktjRE9tMU9lNHZUZXFmN29vQ18wU19tUllhS2Q3T1Q2SkwxQUllQmFRaU5XcXNOa0dGUDd3eERua25xc3NTd0tvU294ak0zUldlMnNkbnlhTkNmaV9FTWwyYnVsNS1YbEVlY3lGU2dFRlZTSDdpcXFPMEJidDNrZ0hQa3l3Z2ZOZkJESktja2dnb1c4VDRJY0dUbmxZMXBhc2U5MjVPTnc?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "gnews-genai-litigation-6-aHR0cHM6Ly9uZXdz",
       "title": "Is Training an AI Model Infringing? Tulane Law Professor Brian Frye Breaks Down AI's Legal Battles - Tulane Law School",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTB6LTBia2xmSVk3V3RvWE9OM1F3UUVDYVFRMzJXczBRR0RDQXk2N21McmFkd1h4aW1manhMTWNseVZpU1FuanI4bnFwamZfSjdZOU41blI5aDU1S2pnalJxSUpidU84RXNDNXYxVXhWOHNRMS1yNU03ODdTY1d6UE5nT2g5R0ktY1dnZS1TM1N1MDlYRnlNNkRMdVV1Mi1RRnk3WGNsemtUQ2VaUWd1VVRwTTZfMWZqSFE?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
       "sourceId": "gnews-genai-litigation",
       "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "gnews-ai-copyright-11-aHR0cHM6Ly9uZXdz",
+      "title": "AI lawsuits explained: Who’s getting sued? - TechTarget",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNEJYR04yNG9sRkE3ODZoSkJ6UlZXUzlycHJmWUhlV01zWUwtaDE0U1Y2a1lkTTNrTTZ6dG1DM2kwTENjcy13a25oeVFmM2pvVVJEMGhtcWY5cUc4WjcycUJnRFBTMW5KWktfblFMenhUUVFsbW5kd29COWNqRFN1cG5TYzYtZw?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Tue, 27 Oct 2026 23:11:57 GMT"
     },
     {
       "id": "gnews-publicity-ai-5-aHR0cHM6Ly9uZXdz",
@@ -241,7 +265,7 @@
       "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     },
     {
-      "id": "gnews-ai-insurance-8-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-9-aHR0cHM6Ly9uZXdz",
       "title": "Chubb CEO Greenberg: Industry Has to ‘Put Arms Around’ AI Liability - Insurance Journal",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3V1ZibmQ4ZzB2TTJfcExZT2RTbUcxX01fUDR3c0FkUEtnRklhWFVUNzExb1ctWGdFZmtMOE5UWW82WWo1ZEhCTWhCLWtrMnZrbjZnWGNuemFxS1FydFJlQ1dDVW1xUG1QUWIwQjZteVV5OGRKaXBZ?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -281,7 +305,7 @@
       "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
-      "id": "gnews-genai-litigation-8-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-9-aHR0cHM6Ly9uZXdz",
       "title": "Blog | From Expert Systems to Generative AI: The Evolution of AI in the Legal Industry - Consilio",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzJlNUdQSmY5ZGJ5SFE0WEswN1p0TjVCOEdtWXZlVU9iUGdDTUhpMUtVNjBSb1FSZnd5c0F4T3U0emh4MVpFQW5SbGRYXzVodkN1OHRzRkZ5UGpMNzJ6T0twNlQtRjFfUDUzcEx0M012VWl4NnN0bE50M2ZsbEZlekF1VHJ0ZGtMTnBtUjBtbEIwTVRPTU9QakZOXzByWjVsOXNSdVdRN0lsTnRn?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -289,39 +313,15 @@
       "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
     },
     {
-      "id": "gnews-ai-copyright-5-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-3-aHR0cHM6Ly9uZXdz",
       "title": "News publishers accuse Trump admin of bias toward AI companies in copyright suit - Politico",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG1zQ1lnQWVLWU95RF9BbGtZWG1XcE80eUZEREVUMmF4WlFReThUWjRlSElwLXhRTzVXazgySWpLOGs0Zl9INmFMb1U1Vjhoc1VCTUx3ZVl6Z2hnSnlkX2txZTZUUG1uSzJfaWRsWWNrU044Y2w4cEF6alhzVEc0b3FuanB1eTQ?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
       "sourceId": "gnews-ai-copyright",
       "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "id": "gnews-publicity-ai-4-aHR0cHM6Ly9uZXdz",
-      "title": "Right Of Publicity Revisited In The AI Era - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWRWVkh1bFp4eG1RRkVmekl6RHB1czBVTHE2dFdSNE5DRElmUG5TTm5Za3NYaTduZnJSUUlXNnRUZWlHbnVIZU4zX0tmcGhhY1BCVUtyZW1pYzlxdXhYQ05GOHRNTTZKZnVvdHRMREl0SGE0ZGQxV1I0eXBHRTZoejBjd0MtX0dMQ282M2ljQTVqMGZ6ei0zcmVSNlN0eFVlVzBsVmRvc0FmMzhtN19DaUtFWFdHR2s?oc=5",
-      "sourceLabel": "Google News — AI right of publicity",
-      "sourceId": "gnews-publicity-ai",
-      "pubDate": "Thu, 24 Sep 2026 06:52:27 GMT"
-    },
-    {
-      "id": "gnews-publicity-ai-2-aHR0cHM6Ly9uZXdz",
-      "title": "Moore to pursue right of publicity statute as part of state AI framework - Maryland Daily Record",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkt1X01RX096NTZhYTNYSXY2NjMtVlI4VmRLSHpPUVhtSktXVG1DNEV6UnRUYUNFcE1yZE1mamh3c2FNeU5PV3pIdURnNE40Slkza1V1WHU4d0RuNDJTdFlzTjBtTUhIWnVoT2hzb2ZaYXFMVGJiZXFrVGkyMFM0STR0elVMRVVuOWJ3c1ZMTDhNV3Y1V2U2SW14VUFXbHlZY1E?oc=5",
-      "sourceLabel": "Google News — AI right of publicity",
-      "sourceId": "gnews-publicity-ai",
-      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "id": "gnews-publicity-ai-1-aHR0cHM6Ly9uZXdz",
-      "title": "Learning from Hollywood? Why the US right of publicity can only serve as a partial model for Europe’s deepfake regulation - Wolters Kluwer",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMGtCUlJnUmFTeHFnTEVyMU5ldkJtN243cENtYi1BWGtiWlJLLWROTElrdE1sVTVsWEkzZnFyOFQxOXcxV3pjdTJfMi1hWW9kelpRMDkwRzYxYzY4NWNVYXNQR3Fma0hFT2kwUjA2NmJZOFJIQkFpQk1XRHNmTzgtODZpdHRsTF9BTW9hXzk2NHlvQmxCVGZNdjhYMnhCZ3ZmMEZyZVQxN1dGU0pyaVpMb0ZfWGgxQlE3OGVhTVJyczg4dHI2UXhGLUozUTlJMEpVTkRLSE1OcXMzSDJ5cEp4emIxYlNfTGNjQWk2NTh6UFhtUTJuTmFrRDg3Q292T2pkRUE?oc=5",
-      "sourceLabel": "Google News — AI right of publicity",
-      "sourceId": "gnews-publicity-ai",
-      "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796076039052,
+  "fetchedAt": 1796122494830,
   "errors": [],
   "sources": [
     {
