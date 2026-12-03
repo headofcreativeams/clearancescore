@@ -3,6 +3,11 @@
   "caseLaw": [],
   "news": [
     {
+      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date - The AI Security Institute (AISI)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2M4VkZieDcxTVVJc1JBTERlR0lHVDl1bllGeVN1ejhFNEM1NzFLREtfam9lTWQ3TlNnQ1h1SThPUndRUjhxY0pEV1Z6Zy1XMDAtdER3eWZNb1BweFJCRFB3Yy02Z19EanZKTGhEeE9KTEFjYkNSWE1laEk2aGUyQWs2V2VQNlYwZzBFUDZ5Wml3c213Z0k1OU90emZSQ1R6RGY4QzI4XzlnVDZ1?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:24:23 GMT"
+    },
+    {
       "title": "Introducing GPT-6 Sol and Luna - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
       "pubDate": "Tue, 22 Sep 2026 18:07:05 GMT"
@@ -10,12 +15,7 @@
     {
       "title": "OpenAI officially launches GPT-6 Astra: How to try it - Mashable",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQclRjZ0xlbS1mTGxpUzdrUzljUW9UcnZWNjlWX3lRS3VWb0x6aTJrd2o5WEdGMkNDNVpuR2pDTHAtSV9sc1lpX3hiZGtLNGRCN2VXTjBnY0RXeVg2dTQybWtmV3MzNWVoZVhyeTdVZkF6enZDSTB4LU51ek92dTk1U0wzRQ?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "GPT-6 Astra and GPT-6.2 Astra solve AISI's hardest cyber range - news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkZ1RE45SDRtRlRBYWRDSWZkM04yOENaNFNsZ0tZSUVrVXBUSWQ5THQzNFJKSHFyQ1VIRHd1b1JGSmtDaGlrNU9mVmRQRjFHLW14b1lTN2RsYnFDRHowWnA1bjFCbWozbjF6X0VkUkVnczRQcENYblRsRHZCS1dDYTM2a3huNEc0djFOaHF5NGN2eWxrZ1E?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 18:46:04 GMT"
+      "pubDate": "Thu, 03 Sep 2026 21:41:59 GMT"
     },
     {
       "title": "OpenAI expands GPT-6 lineup with cheaper Sol and Luna models - Reuters",
@@ -28,22 +28,22 @@
       "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "OpenAI upgrading ChatGPT and Codex with two more GPT-6 models - 9to5Mac",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTJxeGhLeG5sZVh1Q1lOX0JHeWZpLXk1cExnT3o5U3JzYngtZmFYY3hoMFNfRzRtZ1JFZlVlLXQwRHhtak5qMFIwZFlBdS1lNi1MNkQ2OEpYVzNSVlltQUprdjBzTGI0SlNodnUxajVaVV9WUW92MFlfUnk0eGJWNEpwNjhEWklwLURSMnJUYWduLTI5Y1dTRg?oc=5",
-      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
+      "title": "GPT-6 Astra: A new generation of intelligence - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11QUxBUVJLdC1jSmtJbmcxQzg4Qm9yUlNPS3JEMEVBanIyY1FRT2k2R0hBTlNnX2VqcWpTSDJUMDV0TjBJN1VGamlrZzVPZw?oc=5",
+      "pubDate": "Thu, 03 Sep 2026 18:42:16 GMT"
+    },
+    {
+      "title": "GPT-6 Astra and GPT-6.2 Astra solve AISI's hardest cyber range - news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkZ1RE45SDRtRlRBYWRDSWZkM04yOENaNFNsZ0tZSUVrVXBUSWQ5THQzNFJKSHFyQ1VIRHd1b1JGSmtDaGlrNU9mVmRQRjFHLW14b1lTN2RsYnFDRHowWnA1bjFCbWozbjF6X0VkUkVnczRQcENYblRsRHZCS1dDYTM2a3huNEc0djFOaHF5NGN2eWxrZ1E?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 18:46:04 GMT"
     },
     {
       "title": "OpenAI Unveils GPT-6 Astra, Trails Anthropic and Meta in Benchmarks - THE ELEC, Korea Electronics Industry Media",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44M2JiX2xrSG5fRzRQMkt3RmktM0czc1RYMWtEeTFfZXRiX1dIdklwLXZmcVAwOG5JQnQ2TnpBSTZQZHhhR1FpRV9nU3RUMkhyT3VZVE44bnFCdnRCREdpSTNaUS1NNHc?oc=5",
       "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "OpenAI Introduces GPT-6 Sol And Luna, Slashing API Prices 50% To Bring Advanced AI To More Users - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa1podlZPcHNTNnRGMU85VE5qN2x0LVpGWHZFRTJwOWVGTkpOdlVOYU5LLU5zSXVJc2IxYkhsMWFaMHJ6bkFCaHFMQnoyTlJibjktVUhOY1k2alNmMUVsNW55dEtCWHRES2VOSTQzQXRGMmRtd0pScWptdlVjVDdRa3dOeFFSMEFzZlFGN1ZCN19ONWU2TTNJaWpaY3NKTTdUY0tzanN3X2QyV3AyeWU5R2NoUXZoSTJZcXpxdnI4OTRqZTRYQ2hUMjJQa1dURkJ2eVk4ZUlNaExlX0hUVFBrZFBzV1oyY29kU2Jr?oc=5",
-      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796200271684,
+  "fetchedAt": 1796294448671,
   "errors": [
     {
       "source": "CourtListener",
