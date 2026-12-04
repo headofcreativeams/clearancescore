@@ -23,14 +23,14 @@
       "pubDate": "Fri, 29 Dec 2023 08:00:00 GMT"
     },
     {
-      "title": "Dall-E 3 Is So Good It’s Stoking an Artist Revolt Against AI Scraping - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXpGelBmZ1BUYjdxV2lGSlMyalRDM0xSR0NMamt5LWNIbThSY3E5ZjdPMjBWRVdDYkxRR1MxVTR6M3BmeV9LakVGWmVKSG1VLWl4aE1aaFJnd1BJUEc3RDQxX2lqamVMZzI0clZsUnYtaXpETld2UmN4UXhXSjBtTHR1NnJYRmNkbUVKM1hvN1BKMXExRU1mRWtVdm9iam1oUEdqZmxqUEpVR1l3X1U5djBla2xhWC1rQzF6Zg?oc=5",
-      "pubDate": "Fri, 03 Nov 2023 07:00:00 GMT"
-    },
-    {
       "title": "How to Use the Dall-E 3 AI Art Generator to Create Stunning Images From Text - PCMag",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmaVdacm5URjBidS1zbkNIQ3lhN29OdEtzY2ZYYnR3VTFaR2c1VTlQVEhBV2JfRFBoUWNXU1pVQlJEUzZVQ3lHaTNoSEZvQk8zLXJoVFZiTWdyRVVjXzJPU3dOc0diQlcwWjFNcDBtb28?oc=5",
       "pubDate": "Thu, 15 Aug 2024 07:00:00 GMT"
+    },
+    {
+      "title": "Dall-E 3 Is So Good It’s Stoking an Artist Revolt Against AI Scraping - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXpGelBmZ1BUYjdxV2lGSlMyalRDM0xSR0NMamt5LWNIbThSY3E5ZjdPMjBWRVdDYkxRR1MxVTR6M3BmeV9LakVGWmVKSG1VLWl4aE1aaFJnd1BJUEc3RDQxX2lqamVMZzI0clZsUnYtaXpETld2UmN4UXhXSjBtTHR1NnJYRmNkbUVKM1hvN1BKMXExRU1mRWtVdm9iam1oUEdqZmxqUEpVR1l3X1U5djBla2xhWC1rQzF6Zg?oc=5",
+      "pubDate": "Fri, 03 Nov 2023 07:00:00 GMT"
     },
     {
       "title": "New OpenAI Art Program Does NOT Claim Copyright for AI - mindmatters.ai",
@@ -43,7 +43,7 @@
       "pubDate": "Sat, 30 Dec 2023 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796400997458,
+  "fetchedAt": 1796426780656,
   "errors": [
     {
       "source": "CourtListener",
