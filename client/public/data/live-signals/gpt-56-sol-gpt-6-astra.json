@@ -3,19 +3,19 @@
   "caseLaw": [],
   "news": [
     {
+      "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
       "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date - The AI Security Institute (AISI)",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2M4VkZieDcxTVVJc1JBTERlR0lHVDl1bllGeVN1ejhFNEM1NzFLREtfam9lTWQ3TlNnQ1h1SThPUndRUjhxY0pEV1Z6Zy1XMDAtdER3eWZNb1BweFJCRFB3Yy02Z19EanZKTGhEeE9KTEFjYkNSWE1laEk2aGUyQWs2V2VQNlYwZzBFUDZ5Wml3c213Z0k1OU90emZSQ1R6RGY4QzI4XzlnVDZ1?oc=5",
       "pubDate": "Tue, 01 Dec 2026 16:24:23 GMT"
     },
     {
-      "title": "Introducing GPT-6 Sol and Luna - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
-      "pubDate": "Tue, 22 Sep 2026 18:07:05 GMT"
-    },
-    {
       "title": "OpenAI officially launches GPT-6 Astra: How to try it - Mashable",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQclRjZ0xlbS1mTGxpUzdrUzljUW9UcnZWNjlWX3lRS3VWb0x6aTJrd2o5WEdGMkNDNVpuR2pDTHAtSV9sc1lpX3hiZGtLNGRCN2VXTjBnY0RXeVg2dTQybWtmV3MzNWVoZVhyeTdVZkF6enZDSTB4LU51ek92dTk1U0wzRQ?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+      "pubDate": "Thu, 03 Sep 2026 21:41:59 GMT"
     },
     {
       "title": "OpenAI expands GPT-6 lineup with cheaper Sol and Luna models - Reuters",
@@ -28,9 +28,9 @@
       "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "GPT-6 Astra: A new generation of intelligence - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11QUxBUVJLdC1jSmtJbmcxQzg4Qm9yUlNPS3JEMEVBanIyY1FRT2k2R0hBTlNnX2VqcWpTSDJUMDV0TjBJN1VGamlrZzVPZw?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 18:42:16 GMT"
+      "title": "Introducing GPT-6.1 Terra - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FeXZFeG9pNFFNNEU4R0tGRjNFYnhBTWFFblE3Snp1MVJVVHJjSlQxb2s5S2FGZnRfNjlzUzkzN1JiZ2pUWl9oRTJlSl80Z0g2Zy1nekNzQ253NU13VE9zYw?oc=5",
+      "pubDate": "Mon, 26 Oct 2026 18:05:36 GMT"
     },
     {
       "title": "OpenAI Unveils GPT-6 Astra, Trails Anthropic and Meta in Benchmarks - THE ELEC, Korea Electronics Industry Media",
@@ -43,7 +43,7 @@
       "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796368528363,
+  "fetchedAt": 1796400999326,
   "errors": [
     {
       "source": "CourtListener",
