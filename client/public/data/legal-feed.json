@@ -33,7 +33,7 @@
       "pubDate": "Fri, 04 Dec 2026 15:14:47 GMT"
     },
     {
-      "id": "gnews-ai-copyright-2-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-1-aHR0cHM6Ly9uZXdz",
       "title": "News Corp Ends Legal Battle With Brave Over AI Copyright Claims - TheWrap",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUFqd1N3eXNpcWc3UGlKaW9qVUpjVjV0MEtWZUxRc2VCSU1SaWZDSEdPRGlQNV8yNDFrQl9TOEhSR3BfTG1SX3lPaXRPa29BTXpGU0pCY2Zqcmk5N3VKUVFLbW5oOHNnV25lS2syUUQtdTdjWDFPV2JEVmN5Q1NtZ01aUkNrWWpuTjVpTHA0RU9vOGFIcnZweERFZ1lrX3J6bVRSVjVtTno?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -161,7 +161,7 @@
       "pubDate": "Wed, 02 Dec 2026 16:15:20 +0000"
     },
     {
-      "id": "gnews-ai-insurance-4-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
       "title": "Small business AI ad use surges, but coverage and compliance lag behind, report finds - Insurance Business",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX0lyN3p6dnFXZ2x6X0p5MUI2WVlIMl9sVndlSXVYRHk2Wkd3UjUtekZVNG9aSUFNcnlxTzNhdzZlQmZiV3RsSDQ0TFBZb0hWeE4yay1PUTlwVlkxbHdjWnZHRjFVTDlZY1lCelRoM3ZIS1BvTFowMzZXZW9NcmdFSUcwNU95dVR4WFJKdUxlUE1GdEJJTF8yZHlrRHFEN1hWZnVETUszclZOYTRZMmN1OGNEQUY0X2FMbHR3d3N5NzQybGhiTTBMRHZXNERYVkt0Um5SeHdiU1JGX2dn?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -175,6 +175,14 @@
       "sourceLabel": "IPWatchdog",
       "sourceId": "ipwatchdog",
       "pubDate": "Wed, 02 Dec 2026 12:15:23 +0000"
+    },
+    {
+      "id": "gnews-ai-copyright-11-aHR0cHM6Ly9uZXdz",
+      "title": "Apple's AI news deals could reshape copyright disputes and content market - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05MFZFaFF3QUNEcDE3OE9UTjRaQXNIYjNuS01qMHdwaXV1VTBZUHo1VUF1M09jSHhKMmxSZkVtaS1CYTl4MFZiUEhqbWhFNE5fQUVvUUU3NzJWd1FiNGg3VkQwNVk1aFFNLUdYb0JsRDd6MXZDWDNKRzRn0gGOAUFVX3lxTE9ueDdMQkNyRTRxZWdFSXZCQjVPM0h0TzBvTXVfcUdBWXI5QjJzU1p0OWJpbUpEZHFBU1R0a2pFVTNQVlJkYVpMYzNSc0RKUk9HcklhT2lza1liSHQ5NFZIYVJCVjJmWlZKaVhfUm1qUm1CbjVVZDhxVlBGUlZjem1GcEpJb0oxeTJkTlNwYXc?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Wed, 02 Dec 2026 07:07:00 GMT"
     },
     {
       "id": "ipwatchdog-9-aHR0cHM6Ly9pcHdh",
@@ -209,6 +217,14 @@
       "pubDate": "Tue, 01 Dec 2026 17:15:01 +0000"
     },
     {
+      "id": "gnews-ai-insurance-10-aHR0cHM6Ly9uZXdz",
+      "title": "Ives initiates Anthropic coverage, saying cheaper AI means customers spend more - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNnBzU2hEdVpaYlRja3V0ZDRLTjZoNDdnOE1iakRnT3BWRlRhSkxXaUlhUlZqekphcHRSUVRpMnNGbFJoNU1XWV9iMEx0YWROcjNHMFRxVFNQbG4tQVdScW81R3dfbkJjT3BRTkRtWU41T0UtUUtvR1VZY09SQ09Ib1BrSGNWWnVfMVhqNnhVX2pqdXhLSnJ4UVR6UTRxdDREZFJ4dzZheXM4U0VIY1FsYzhPLWpHMW5lUVNwbVJPZF95a1pRTVBSNExhVGlLdkRKY0oxUA?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Tue, 01 Dec 2026 15:33:49 GMT"
+    },
+    {
       "id": "gnews-genai-litigation-0-aHR0cHM6Ly9uZXdz",
       "title": "AI chats in litigation—why marketers and agencies should treat prompts as potential evidence - Ad Age",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE52cGhtOS0zTC13QXJIeHNjWmFZNTZBLUlDUzRzdjZvZHRiRkpSZTJlcmhzT1FxOU5jeF9LcHgtaUtzcDFpOEZ1M3RwRF9wekxpUGE2REJIZ2NCWk1HajZZOUg1ZG9NS3hyM3RxbG1qS191bWw3NWZLV2U2VWdqdFVOU2Y0ck13LWZUMVh2OEZrQQ?oc=5",
@@ -233,7 +249,7 @@
       "pubDate": "Tue, 24 Nov 2026 18:37:49 GMT"
     },
     {
-      "id": "gnews-ai-copyright-4-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-2-aHR0cHM6Ly9uZXdz",
       "title": "Third Circuit Ruling In AI Copyright Lawsuit Rejects Fair Use Defense - Legal 500",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWDZrR2I5WXRQWWdTazBmWDMxYjFZeFdkN1JpV0sxaUxSak9qcXlYaEs1cHNJX19Gd1I0WF9XVHoxRmRwcnhuLXR4Wnc4amtZOG4wSExqRUtwa25PRTZLUlBfbi1lbGNHLXJfcklUSnl0aVpSTTJJSldicWJCdDBlblM1d0dpaGJnNS15anM3eGhVRWJyNlFvb1hSaVRieXNEWjBPU2VSOElpOGNWMnB1Ym1UUW5nWlpicng0UGsxaTRfRHRiemYtNDlURjY5S0dKeW93aG5KaFBJakk?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -249,6 +265,14 @@
       "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
+      "id": "gnews-ai-copyright-8-aHR0cHM6Ly9uZXdz",
+      "title": "COPYRIGHT NEWS—Anthropic and Meta self-helped themselves to AI training materials, new lawsuit asserts - VitalLaw.com",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLW9HRlRYZGg3aXBsVEllckNNdEJ5a3BMZXYxeWphaUJranRsTnd2QldMY29xNHI3U2JDZTA1Vy0wVGZZRGZyVkRuaFJWLVBMd1QybEVnU1VBejBIem9QSnJyVWdhOHJrZWxNS0dvVFpmZVoxaGp5aHotUzdHalVwM3pjdXhxckVVemlsUWhzbjd3WnlyLUkzdVlyTS1ka2tYSU9acHFaQVhRZXczOTZaQkQzbUItemZnZmdVdDI0TzRTNUhqemtsNUNMdnBQbDhWRG5aY0hCekRtLUg4ZDFkWV81aE91aHVReWgtVG5WaE1pS0lDVmpUTTFNZ3Zzdw?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
       "id": "gnews-genai-litigation-5-aHR0cHM6Ly9uZXdz",
       "title": "Your expert used AI. Now what? | Legal Loop - NY Daily Record",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORnR6anhUMzNTdzhabTBBVXJyYjNiTHZHZ3g1VWRyWWg3ZXBrWTRTRVNrLUZYZGRPNEN1TXBoYm9RUVJVMkJTUDJIT0JoYUZrcXB0UXlBemdsaDVaUGcxT2dqU2FXMmR6NlhhTDJTT1JUYnRsT1IxSFh5YVdWbTlZU1dFdGkxVnB3?oc=5",
@@ -257,7 +281,7 @@
       "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-copyright-6-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-5-aHR0cHM6Ly9uZXdz",
       "title": "DistroKid Hands Over AI Music Data in Suno Copyright Lawsuit - Law Commentary",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEtSblA3TmF6a3lLeFI5dnE1Vm8wekVDZkJqQlRGWjZiY21Cd0xrZXRqOHRJc2FuY2swSTZCTEZVTGRzQnNyQlFQdU8tR2tOZ1FqRGplSU9mRFlMcEdPLUZsV3hhVjhmNk9SY3dHUnNUVXkyM3g0ZDV5MmQ3OEt0RHk0c1djWTZsTnJCZ193?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -281,47 +305,23 @@
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-copyright-10-aHR0cHM6Ly9uZXdz",
-      "title": "DistroKid Gives AI Upload Data to UMG and Sony for Suno Copyright Lawsuit After Initial Refusal - Billboard",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nWDRQTFlBMmxHLXROZkRtbTZaZVhzTktydHhJaVNzakVEUzU4YnVRSzdyUXowaVowalA2ZkVZM0I1YVktSjZrT29qWU1jRFJmZ1FocWVZSmp5U19KWnpKVjhaRFlHM3pmSEpQYlY1RFFjajBWcGZrakxR?oc=5",
-      "sourceLabel": "Google News — AI copyright lawsuits",
-      "sourceId": "gnews-ai-copyright",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "gnews-genai-litigation-7-aHR0cHM6Ly9uZXdz",
-      "title": "McGuireWoods’ Greg Hawver Speaks at Harvey FORUM Chicago About Legal AI - McGuireWoods",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGtVTnRtOVI5QXFhOTdEZm1YN1ZaVG0wWUNUTUhIWkFsSWtjN05HblVUdFFGX29STUdTaGFTUWY0c2JHOTEzYWwxSmFCcUZ2VjJIV3NxNlBOR2VQOVl4ckZhakljaV9ZOHZNSFFzZXJWM1NyNW9wUG1Pd1ZDVE9zSjlWWjBHY1VoeDZReUZJYV9yLWx3OTRCY1ZadURPT3dZVnZPUC1qSEZyNVh0VFA2UG9rUm5NZmNTNFl1Y2VHWHEyOUMyci1r?oc=5",
-      "sourceLabel": "Google News — Generative AI litigation",
-      "sourceId": "gnews-genai-litigation",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
-      "title": "Cowbell unveils AI liability insurance for small businesses that deploy AI agents - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcExlLVNfRlNMRTdiUHczTEZPQktjRE9tMU9lNHZUZXFmN29vQ18wU19tUllhS2Q3T1Q2SkwxQUllQmFRaU5XcXNOa0dGUDd3eERua25xc3NTd0tvU294ak0zUldlMnNkbnlhTkNmaV9FTWwyYnVsNS1YbEVlY3lGU2dFRlZTSDdpcXFPMEJidDNrZ0hQa3l3Z2ZOZkJESktja2dnb1c4VDRJY0dUbmxZMXBhc2U5MjVPTnc?oc=5",
+      "id": "gnews-ai-insurance-8-aHR0cHM6Ly9uZXdz",
+      "title": "Cowbell Introduces Standalone AI Liability Insurance to Address Agentic AI Risks for U.S. SMEs - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeUM1TmxKRE1vSXFxSmV2b0N6WHpvOEpJSkpkMFBUN1RlNGJma1MwMWMwbk1PYzJVY2ZWQV9MRVIwei04T1MtdmktQl83ajhQQ056RjJfVmhjbnBaVXF0emE3SXF2Z2VrRUlJSXcwNmVfRlNaT0pGVXpHVE12NnNoNERUaWF5a1VTdDc4dEptRV9UYWphdm1NRjREQjdHcE51bHI0cFg3Z2Vyd29rejVIT0hXY3FBWWNaN3FyVzRtQWFRUUNpSTl6OTMtM1BoQQ?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
-      "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-insurance-7-aHR0cHM6Ly9uZXdz",
-      "title": "This Law Firm Just Bought Malpractice Insurance for its A.I. Agents - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXFuOUJSYi1iVEUzaFZ1Yk90dW9TTldVaXpyNXpoUnJqMW9OTEkzZVNOdl9yVFFMTi1Nb1RLSERwLTByY2J4SXlqWVNRY3pfZG50TnZTdzJUN3Z2ZVEzcVFuQ0VNX2pBRWdjaUJMNEJtQUI3NC1nNURiOGMzbEt1V0M1ODlRRE5iTHFVQnJUY2s5YlFhaG45MjdSdDBrR1VYSXFVWnRoWUc?oc=5",
+      "id": "gnews-ai-insurance-9-aHR0cHM6Ly9uZXdz",
+      "title": "What Anthropic’s IPO Reveals About AI and Insurance Exposures - Bloomberg Law News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTJXYVZwV2N4clZiUnJRM3hSMTBQeTJTWkQwdVd5bmJCTEVhMDVQWGxzZmNwemRtQ0FuMEROd1kxQmh6UWJDMktMLXl3cDlFTE5UUUpMZGpITGdKMkZ4UXZ1VzViaHY0ME9VTDlrbVE5ekx4Vy1oVy1UWWhCcnRpRW56c3lST0RaemItTDFTVmE3UC0yWjJNMVREbDJySno4RzFFUlpKX2Z0RUpFay1PSmJvRjVpNmk2UTN0VTg1dzVpU0FfUG9oVw?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
-      "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "gnews-ai-copyright-8-aHR0cHM6Ly9uZXdz",
-      "title": "Elvis Presley rights holders sue AI music generator over licensing, copyright violations - Courthouse News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWl9QOU9FTHlvTDM5ZGZNYURHd0l1dEQxTldqd2M4d2V3aWhncm1vd2pCZ1NvTDNXRlBCNDBtRFZ3VlZ3aEFzNnlxR2l6RFE5QzRJdHphWGlpLUtEMjVBNFJLdFVYOG9kUUxMVVlmR1VLckVNbkktVk8wNEdkUEtsRHVlekoxVzRiTjZXczE3ckVNd0dPMmhEcUhUb1dGOFp3emRUcm5ldHBRNmVaRmo2N2dEMThsdXlwUlE?oc=5",
-      "sourceLabel": "Google News — AI copyright lawsuits",
-      "sourceId": "gnews-ai-copyright",
-      "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796478451619,
+  "fetchedAt": 1796507052576,
   "errors": [],
   "sources": [
     {
