@@ -3,14 +3,14 @@
   "caseLaw": [],
   "news": [
     {
-      "title": "German Photographers Take on Stability AI in Major Copyright Test Case - PetaPixel",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVFTLUpnS3NRX1NvMHRDU0FJb2xUaFpOVEhjY3lxcGNLdmNzZ09EQlZyNUlPc2c4MUluWW5QQ29sUUU1QkVZYjc2c0RyV3RrblYzTEFJQnExSF9uMUtEZENBVGNfN2hsN1ZMU0Mtcm1VM0lWYnk1ekVqSVJIQmw5LUJVM3hRZ3JuR2dESVhXMm5GblIzR3FLM2tqcnc3TUxRNms0OExxZw?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 13:22:42 GMT"
-    },
-    {
       "title": "Getty Images vs. Stability AI: copyright explained - Winston Taylor",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkNnTnRGNGhUNGFPaENodi1LWWUwMHMwa3pDdzZ0MnZPSEdwdDZrSTkxNUF3RmxDZ3V6U1hwbFJHNzBJNzhqdG1OdU8xbGU2ZXpHOWU0SUZjaFhISTBaSE5HSVBUNVVrZ3V4dUZMckc4MlJxUG5OM0NEeWJpX0YtVTBwV2pTMF9SUjRYQVBXSkI?oc=5",
       "pubDate": "Tue, 07 Jul 2026 12:34:49 GMT"
+    },
+    {
+      "title": "German Photographers Take on Stability AI in Major Copyright Test Case - PetaPixel",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVFTLUpnS3NRX1NvMHRDU0FJb2xUaFpOVEhjY3lxcGNLdmNzZ09EQlZyNUlPc2c4MUluWW5QQ29sUUU1QkVZYjc2c0RyV3RrblYzTEFJQnExSF9uMUtEZENBVGNfN2hsN1ZMU0Mtcm1VM0lWYnk1ekVqSVJIQmw5LUJVM3hRZ3JuR2dESVhXMm5GblIzR3FLM2tqcnc3TUxRNms0OExxZw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 13:22:42 GMT"
     },
     {
       "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money - CNET",
@@ -43,11 +43,11 @@
       "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796445504562,
+  "fetchedAt": 1796478453357,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 405"
+      "message": "HTTP 401"
     }
   ]
 }

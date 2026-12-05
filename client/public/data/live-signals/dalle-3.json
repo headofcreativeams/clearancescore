@@ -8,6 +8,11 @@
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "What Is DALL-E? How It Worked and What Replaced It in 2026 - Shopify",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RbUxtU3ptYzZ2Zk5xc01WV0Q5TmFSQXduZW16UEdHMW16Q3BHXzEwRmd4ZTdVUm9KT1N4MEtUb0JSXzNRaGRJcU8zaw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title": "Dall-E 3: AI image generator unveils major new upgrades and ChatGPT integration - BBC Science Focus Magazine",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TSGFzSkNMeG90bVlpWnYzWDNLakt3M0l2cW54YnA2TjJUVzdWcWNpaU5ILW14a3JIdGpYaEl0eHAtSXRPMXdrR0FsRnhVRHVJN1dUWkotd3VZMWRiN1JZV3N2cw?oc=5",
       "pubDate": "Thu, 21 Sep 2023 07:00:00 GMT"
@@ -23,31 +28,26 @@
       "pubDate": "Fri, 29 Dec 2023 08:00:00 GMT"
     },
     {
-      "title": "Dall-E 3 Is So Good It’s Stoking an Artist Revolt Against AI Scraping - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXpGelBmZ1BUYjdxV2lGSlMyalRDM0xSR0NMamt5LWNIbThSY3E5ZjdPMjBWRVdDYkxRR1MxVTR6M3BmeV9LakVGWmVKSG1VLWl4aE1aaFJnd1BJUEc3RDQxX2lqamVMZzI0clZsUnYtaXpETld2UmN4UXhXSjBtTHR1NnJYRmNkbUVKM1hvN1BKMXExRU1mRWtVdm9iam1oUEdqZmxqUEpVR1l3X1U5djBla2xhWC1rQzF6Zg?oc=5",
-      "pubDate": "Fri, 03 Nov 2023 07:00:00 GMT"
-    },
-    {
       "title": "How to Use the Dall-E 3 AI Art Generator to Create Stunning Images From Text - PCMag",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmaVdacm5URjBidS1zbkNIQ3lhN29OdEtzY2ZYYnR3VTFaR2c1VTlQVEhBV2JfRFBoUWNXU1pVQlJEUzZVQ3lHaTNoSEZvQk8zLXJoVFZiTWdyRVVjXzJPU3dOc0diQlcwWjFNcDBtb28?oc=5",
       "pubDate": "Thu, 15 Aug 2024 07:00:00 GMT"
     },
     {
+      "title": "Dall-E 3 Is So Good It’s Stoking an Artist Revolt Against AI Scraping - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXpGelBmZ1BUYjdxV2lGSlMyalRDM0xSR0NMamt5LWNIbThSY3E5ZjdPMjBWRVdDYkxRR1MxVTR6M3BmeV9LakVGWmVKSG1VLWl4aE1aaFJnd1BJUEc3RDQxX2lqamVMZzI0clZsUnYtaXpETld2UmN4UXhXSjBtTHR1NnJYRmNkbUVKM1hvN1BKMXExRU1mRWtVdm9iam1oUEdqZmxqUEpVR1l3X1U5djBla2xhWC1rQzF6Zg?oc=5",
+      "pubDate": "Fri, 03 Nov 2023 07:00:00 GMT"
+    },
+    {
       "title": "New OpenAI Art Program Does NOT Claim Copyright for AI - mindmatters.ai",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOEdWZFNCb2FDbmEyRXExbjcwV3NVM3JTN2JUVDl5d1E5VHNscFVJUFhoLUJmMWJ5QmZtNW01WlA5N25aZ0NYLThjYThsblRlYXVCUURRclFBbUVlbjNHQkZYRkxBUDdGWjRWaW1HMzl3UEg3TGFaQVZsVWRub0pkOGdKU1pPRnlSSDVXU2wydw?oc=5",
       "pubDate": "Fri, 22 Jul 2022 07:00:00 GMT"
-    },
-    {
-      "title": "DALL-E 3 can generate copyrighted motifs without explicit prompt - the-decoder.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0xhWVRXRTVFOFJDbElteTlZYjdjZEFYRC02Ny1BN0JINDQtMXV3TTllVGFkSlBUb1BDNWx0dXhkVlU0SUZhd01TRnVBeXpySDk3YTVkSjVsWHU5ZTNST3Q1T0c4RnVNM1NrYmlWcEdUaUFObUFXRjlZU1NEMm9odWtZZ1pLdzltVEhMMmdJcEY5Zkk?oc=5",
-      "pubDate": "Sat, 30 Dec 2023 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796445503602,
+  "fetchedAt": 1796478452350,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 405"
+      "message": "HTTP 401"
     }
   ]
 }
