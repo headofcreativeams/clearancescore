@@ -28,11 +28,6 @@
       "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT"
     },
     {
-      "title": "An OpenAI test model escaped and broke into a real company’s servers - CNN",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Mc1hoajNGS2RtZ1k5RGRpcUFzaDZrUW81NmRySG1aeXFkWGxsYldzRTltai1Ga000VHVSMkJfZlNEQ01vVHd4cVJVa3JVcTlzdjNLVnZDOXhOVHUzVGh6UXNJS0hXdWExSmlKejNxbWpKOVlKTm4wR3lKbXg?oc=5",
-      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT"
-    },
-    {
       "title": "ChatGPT maker OpenAI says its AI technology acted on its own in an 'unprecedented' hack of Hugging Face - ABC7 Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNEtTV29RNktEVDNid3p2NldvajJlVFBudnRxTURGVzdxQ0hKaUtMeFZwTWdWdzRuVG1qbWkzNnIwZklqckw3NTUwMWRGbjNHMUY0TUIyNkJOdzVjcnppQkVvY19xVElxVDAzRjNuRmJFRmNma3M0dVgydXpVdllvdnB6N1hxdER4V2dkMFBsOUwwa0NqSElIUnZqUW9XT0prUXgteU5veDhncVN0bEpUVFNhY9IBuAFBVV95cUxPMTFVZXNyOVplSGdVVUVFOVZJRWZfYktDRDQ1RjlwRGt0dHRmMzFiMWZjbFd4M2NpQ1JvRmE5Y0tzR05XcnRoU2lzdnE2ZDdkaEtoZFp2a0VybENSSFZrZnAzUFNybGM3RFN4SW1ueXhuNkVtRC0ySXRnR3lmTVNsYWlaY09CRWhydVdpUm9VcW1IX3NEMUlTbG5VUS13MTlVUEpnb2lJV0l6ZEQxdnJhRE05VEJscGt1?oc=5",
       "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT"
@@ -41,13 +36,18 @@
       "title": "Why is Anthropic destroying books? | Kathryn James - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEVlRFRITW81TFBYNkJON2N0aGs4UXRmaG9qR0xaUG1HaVNlc0RGbEdPUlJXZjd0cHRDa1p1Mk1tTC16S3RBOWFuTHpCQmpTdzVVOW55cGNwOGk3clh2UGxhdnN4S09CTjUxbEk0anF5aXRjRGc2Q2VTSmQ1UmZvVlVwQWI0RkhNQVdV?oc=5",
       "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "After the Cancellation of ‘Call Me, I'll Hide the Body,’ What Comes Next? - Publishers Weekly",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdENnbVVFMjQ5Qnk1WHkzcnhvYU1idlJWUlBuVlI1VE5wLUp4cjhfZ0pjOTFDLWgxNFhBTDZHWFNOVmtsVFNnSzhvcVVCUllnQnpYUzladlFuM010S1Y5Zlh3MjZQZGkzZE9LRHlhY3laZzcyb2Mwa2tZRVQwS2h0WXFrY19yN2UybWpSYzJFMEVxTmwweWg1ZmVXWlRwRHh0cXVySFJhU0hJWGh0Vll4ako2R0JjbGNkTGdnV244VXEtcXZNVW16ekxsdnFGczl6RXVVWFZnLWY0YlBaMVZQY1JBMFBDREEwc3ZYM21sazZMRHBv?oc=5",
+      "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796507055627,
+  "fetchedAt": 1796525297666,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 401"
+      "message": "HTTP 405"
     }
   ]
 }

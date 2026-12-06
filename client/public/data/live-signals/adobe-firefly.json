@@ -28,9 +28,9 @@
       "pubDate": "Fri, 19 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "Adobe Firefly Launches AI Music, Voiceover and Sound Effects Generators - RouteNote",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0ltNXZONlp2S201THUzVExHSHk1eEFUaWwxX2xCNms0M0JlS3JHTTl5bG5DNklFbUFNUFliZkFuVmJZMVBkV3l0a1lIRTMtQ0ZNYjRSamU4cC1lQXBqekxoVDVvVTh6X3REallwOE5COWYwYWcwaFVJVUFtYkxJdzE3OUduRS0wVVE1Z1Y5S2dQQXFLcVJ0aGhGUTJuQnpn?oc=5",
-      "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
+      "title": "Who gets to train creative AI? Adobe’s Firefly expansion puts licensing in focus - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT1A3VktZMUY1Yk9zLVdiTFVsYXZpZG0yTGVEcmx6ZFhrWlhJWlZ3ZkdaOC1CN0w3SFBXcUJyeGxpci1XdVdqMm52dkZlLV9xaE82QmkzSDdpQ215ME9ia1luVGUzaFZWT211REtJV214WjE1SlFwMEtUeTZQR1BlQ2RNR1JpU2p1ZHIxRmVpSVZxNEk3Q2hMQWJVX3NBaU9WeG0zWjY0WWVCbUpBV244MjIteWhPSjBDemhRY3c2VlhtV1lhMXdaelRCbXJTcTZHbUpXemh1em9pOGlYNTZ6TUY3YlPSAeoBQVVfeXFMT2FwQVRNYTg0X0xKU1RXcERuYmxhVmd0R2hxSldhaWFVdjB0X3p3UzBtSU55STJWYWZQODdtd3ZLQ0VwTjVVcnJjLWZNWWEyODRFblU4UEdEMVRrcldIdHRFUllkQVZSRWx1Nm1Ia29KRk5fdFBvdi1UTjJTUXAxUnFvOFlESENFWkdzXzZDME0tRWJZdWNybDVHbG40THVOOW8wQndYWjZURENFaDZ5QTVaYVFPd1ZGNzlwVXdXU0ZncXRJcnhrT3A1QXNmc1dVMmJ6SjhiMEpWZGFacTdWTmpsbVNuX2w1OUJ3?oc=5",
+      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Adobe sued for trademark infringement over 'Foundry' AI tool - Reuters",
@@ -38,16 +38,16 @@
       "pubDate": "Thu, 12 Mar 2026 07:00:00 GMT"
     },
     {
-      "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money - CNET",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
+      "title": "Adobe Firefly Launches AI Music, Voiceover and Sound Effects Generators - RouteNote",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0ltNXZONlp2S201THUzVExHSHk1eEFUaWwxX2xCNms0M0JlS3JHTTl5bG5DNklFbUFNUFliZkFuVmJZMVBkV3l0a1lIRTMtQ0ZNYjRSamU4cC1lQXBqekxoVDVvVTh6X3REallwOE5COWYwYWcwaFVJVUFtYkxJdzE3OUduRS0wVVE1Z1Y5S2dQQXFLcVJ0aGhGUTJuQnpn?oc=5",
+      "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796507053729,
+  "fetchedAt": 1796525295710,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 401"
+      "message": "HTTP 405"
     }
   ]
 }
