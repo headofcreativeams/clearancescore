@@ -13,11 +13,6 @@
       "pubDate": "Sun, 15 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Adobe Firefly: Adobe Presents Its AI Image Generator - NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkYwNUpkbE5mT2E1alNtdjNoQzVpVmt2NEgzOUN5Si1Bbk53SjMzQXhLOVY1WURFVDdybm9vcjBGa3Rod2tRWVkxbHJ4aGt0UDZCVEprRURhMzNyR0NsRzU4dld6UGNfd3U4LVMyWVExYU80SlFnYUU3a2Z3NUU0aDJR?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 19:10:34 GMT"
-    },
-    {
       "title": "How to Make an Image From Text With AI in 2026 Using Adobe Firefly - CNET",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZkY3UHp2ZmdjZWs2UlB3OG51bXNFYk9aRGhjOUJMVG1zRXltWDEtdmVJVERnRl9SYkVlZzZidkpLTkFIYUM5ZUg0aE1ZN0JRMzUwM18zVHZ1TUNTTVdlb1NfdUxFaHZRRTF1VDAxeFM5b3NIVWRubG1SeDJNelJlbUx0eEVkeGZic2RvcHdkMGU5V19sQlFxOVN0RVFMS0l2a09F?oc=5",
       "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
@@ -41,13 +36,18 @@
       "title": "Adobe Firefly Launches AI Music, Voiceover and Sound Effects Generators - RouteNote",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0ltNXZONlp2S201THUzVExHSHk1eEFUaWwxX2xCNms0M0JlS3JHTTl5bG5DNklFbUFNUFliZkFuVmJZMVBkV3l0a1lIRTMtQ0ZNYjRSamU4cC1lQXBqekxoVDVvVTh6X3REallwOE5COWYwYWcwaFVJVUFtYkxJdzE3OUduRS0wVVE1Z1Y5S2dQQXFLcVJ0aGhGUTJuQnpn?oc=5",
       "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money - CNET",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796556521202,
+  "fetchedAt": 1796585340244,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "This operation was aborted"
+      "message": "HTTP 401"
     }
   ]
 }

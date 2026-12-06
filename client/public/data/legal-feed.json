@@ -2,6 +2,14 @@
   "items": [
     {
       "id": "ipwatchdog-0-aHR0cHM6Ly9pcHdh",
+      "title": "It’s Time for the Ninth Circuit to Rein In the Rogers Test—Again",
+      "link": "https://ipwatchdog.com/2026/12/06/time-ninth-circuit-rein-rogers-test-again/",
+      "sourceLabel": "IPWatchdog",
+      "sourceId": "ipwatchdog",
+      "pubDate": "Sun, 06 Dec 2026 17:15:39 +0000"
+    },
+    {
+      "id": "ipwatchdog-1-aHR0cHM6Ly9pcHdh",
       "title": "Harness IP Seeks a Trademark Associate Attorney",
       "link": "https://ipwatchdog.com/2026/12/06/harness-ip-seeks-a-trademark-associate-attorney/",
       "sourceLabel": "IPWatchdog",
@@ -9,7 +17,7 @@
       "pubDate": "Sun, 06 Dec 2026 10:15:00 +0000"
     },
     {
-      "id": "ipwatchdog-1-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-2-aHR0cHM6Ly9pcHdh",
       "title": "Other Barks &#038; Bites for Friday, December 4: IFI CLAIMS S&#038;P 100 Rankings Show Qualcomm’s Patent Gains; Research Security Act Would Require Safeguards for Federally-Funded IP; and USPTO RFI Seeks SI-Enabled Patent Publication Process",
       "link": "https://ipwatchdog.com/2026/12/04/bites-barks-research-security-act-would-require-safeguards-for-federally-funded-ip-and-uspto-rfi-seek/",
       "sourceLabel": "IPWatchdog",
@@ -17,7 +25,7 @@
       "pubDate": "Fri, 04 Dec 2026 19:15:31 +0000"
     },
     {
-      "id": "gnews-ai-copyright-3-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-1-aHR0cHM6Ly9uZXdz",
       "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlktYWt4S2x5M3MzZm1WZXYzeUVSa2ctM1F3cGhIZE8tTVdUVHJnczlXY1RBSEVDZk41S1RWSnJULXBoeDZncDcxbEN3UHBYeDZ3dFRZYmpSMF9WTF90SVV4ekt2X2Vqd1NJQ2p6eUhDUWhuNGd0RlFtcmZRTmhfNTdGdVE4em9hV01nYXUyQXBod05XanR3QkNYRHl5WEJwUnhfZVQyZkswQ0s3YUFCLTdHRFM2VWtTTW1EdTNyVWRJNDQ?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -25,20 +33,12 @@
       "pubDate": "Fri, 04 Dec 2026 18:43:28 GMT"
     },
     {
-      "id": "gnews-ai-copyright-6-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-5-aHR0cHM6Ly9uZXdz",
       "title": "DistroKid Seeks Dismissal of Universal Music Copyright Lawsuit, Accusing It of Trying to Kill Rival With ‘Superior Value’ - Variety",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUExaQ3VtWS1WSlZWVkRIR29jRjNNeS1NTDNlNWQzYm9XbVVLWDhLMzJoWWxpclVlMU9URnpDTU5zcHFqa2JqRTNzbVcyM1JGT0JOcDFtUHpuc2c1ZHJOa3ZMNmF3NGQ3QXVQdWk0RTBRZDVZYXdSeXlzV21EenhHZDF1N0tfWWp1OEs3TmUtbjdGNVlSRVI4bnFJRk9mX0o4OVd3b1Vna0Exdw?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
       "sourceId": "gnews-ai-copyright",
       "pubDate": "Fri, 04 Dec 2026 18:15:00 GMT"
-    },
-    {
-      "id": "gnews-ai-copyright-2-aHR0cHM6Ly9uZXdz",
-      "title": "News Corp, Brave Settle AI Scraping Lawsuit After $150,000-Per-Article Threat - Hoodline",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2Nsa3MwM0d5aDBBNEFQVlpVTzlUaFFaTGpUNzFQQVRJMUoxUTZ4MGw1UXlIekhuSmk0ZTlmZ2FLUUlPVFlLSTFHNkV4R0RRdkxtV2tJLTFpTkJuWTIwdml3WElIOEVObnl3VnZRRVpxZ3V6LVNVT0RDNmlKSFRNUWZOdGFFaWlhQVc2OXFodEdPWVNLR3p6N3J2UkdGZl9NN1FvckIydEc?oc=5",
-      "sourceLabel": "Google News — AI copyright lawsuits",
-      "sourceId": "gnews-ai-copyright",
-      "pubDate": "Fri, 04 Dec 2026 18:10:20 GMT"
     },
     {
       "id": "gnews-ai-insurance-2-aHR0cHM6Ly9uZXdz",
@@ -49,7 +49,7 @@
       "pubDate": "Fri, 04 Dec 2026 15:14:47 GMT"
     },
     {
-      "id": "gnews-ai-copyright-1-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-2-aHR0cHM6Ly9uZXdz",
       "title": "News Corp Ends Legal Battle With Brave Over AI Copyright Claims - TheWrap",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUFqd1N3eXNpcWc3UGlKaW9qVUpjVjV0MEtWZUxRc2VCSU1SaWZDSEdPRGlQNV8yNDFrQl9TOEhSR3BfTG1SX3lPaXRPa29BTXpGU0pCY2Zqcmk5N3VKUVFLbW5oOHNnV25lS2syUUQtdTdjWDFPV2JEVmN5Q1NtZ01aUkNrWWpuTjVpTHA0RU9vOGFIcnZweERFZ1lrX3J6bVRSVjVtTno?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -81,7 +81,7 @@
       "pubDate": "Fri, 04 Dec 2026 09:12:56 GMT"
     },
     {
-      "id": "ipwatchdog-2-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-3-aHR0cHM6Ly9pcHdh",
       "title": "Federal Circuit Upholds Director Sanctions Against PQA for Refusing Mandated Discovery",
       "link": "https://ipwatchdog.com/2026/12/03/federal-circuit-upholds-director-sanctions-against-pqa-for-refusing-mandated-discovery/",
       "sourceLabel": "IPWatchdog",
@@ -89,7 +89,7 @@
       "pubDate": "Thu, 03 Dec 2026 23:15:09 +0000"
     },
     {
-      "id": "ipwatchdog-3-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-4-aHR0cHM6Ly9pcHdh",
       "title": "CAFC Remands Attorney’s Fees Award Against OpenSky, Denies VLSI Challenge to Sanctions Award",
       "link": "https://ipwatchdog.com/2026/12/03/cafc-remands-attorneys-fees-award-against-opensky-denies-vlsi-challenge-to-sanctions-award/",
       "sourceLabel": "IPWatchdog",
@@ -105,7 +105,7 @@
       "pubDate": "Thu, 03 Dec 2026 19:14:21 GMT"
     },
     {
-      "id": "gnews-genai-litigation-2-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-1-aHR0cHM6Ly9uZXdz",
       "title": "Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber - IAPP",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXZDcFV1OVY1YzBqVUN2VjdHdWNfZV9JeEVxYzNyWElSY0d1U0hMdlZXVGZqMXBYTFRCZkJlcVpIZWl3MmVZdEw4TkxTVS1tbG9vZ3BNNEs0NUNBZEgzT2NrWGhWajlIX1cwRDVDekg0LWR1NGRMX0ZRdEQ0dzRFYlhKT3F0SXJ2Ynkyc2Zkb0w4WmtkOWRvbUJVME1va1FVc2dkcXlJbVBTUXd2Wmt4SFhnRWc?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -113,7 +113,7 @@
       "pubDate": "Thu, 03 Dec 2026 18:14:03 GMT"
     },
     {
-      "id": "ipwatchdog-4-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-5-aHR0cHM6Ly9pcHdh",
       "title": "After Satius, Patent Owners Should Audit Their Claims for the Impossible",
       "link": "https://ipwatchdog.com/2026/12/03/after-satius-patent-owners-should-audit-their-claims-for-the-impossible/",
       "sourceLabel": "IPWatchdog",
@@ -121,7 +121,7 @@
       "pubDate": "Thu, 03 Dec 2026 17:15:30 +0000"
     },
     {
-      "id": "gnews-genai-litigation-1-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-2-aHR0cHM6Ly9uZXdz",
       "title": "Legal Holds in the Age of Generative AI: What Exactly Are We Preserving? - The National Law Review",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnhHWFVFVGNOVXREeVZGZ24xLVRIa0ZOdE9vYlk3am1GdVFocEtaVDR6WmhDdGNlQWdSNENORVZzVDYyMTdqZlQwSXR6Yk53Q1pCcjZ5NllOUzllZDdlaVZySWtFX1h4RjN1bjV6dGJIZlBQSGZaei1XUVBvdl9iLTM1RG9WLTR2M0FkTnVsLWRDTmZyZEZjWNIBngFBVV95cUxQS2ZXd3JvRWVVRWJMQWw2Q3B5VWNBZ1Q0SVpRVU5OSnFtNlR0X0hHZjhuQ0UyRFVrUEZ2aWhDUzhCdmltcWtYSVJoV3U4cGozNDRIQXhmTnlpMjVVZTFZemRRaFFta3NoeldRT2Y0eENqVi1iQ2FmT0VRVmVlTE5wMDhBYk55WXRxSVFUNWNNYkhkRUNnN3NJTEhiT1duUQ?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -129,7 +129,7 @@
       "pubDate": "Thu, 03 Dec 2026 13:13:43 GMT"
     },
     {
-      "id": "ipwatchdog-5-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-6-aHR0cHM6Ly9pcHdh",
       "title": "Second Circuit Clarifies DTSA Pleading Standards",
       "link": "https://ipwatchdog.com/2026/12/03/second-circuit-clarifies-dtsa-pleading-standards/",
       "sourceLabel": "IPWatchdog",
@@ -137,7 +137,7 @@
       "pubDate": "Thu, 03 Dec 2026 12:15:34 +0000"
     },
     {
-      "id": "ipwatchdog-6-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-7-aHR0cHM6Ly9pcHdh",
       "title": "Hatch-Waxman: The Patent Bargain Behind America’s Generic Drug Market",
       "link": "https://ipwatchdog.com/2026/12/02/hatch-waxman-the-patent-bargain-behind-americas-generic-drug-market/",
       "sourceLabel": "IPWatchdog",
@@ -153,7 +153,7 @@
       "pubDate": "Wed, 02 Dec 2026 20:28:41 GMT"
     },
     {
-      "id": "ipwatchdog-7-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-8-aHR0cHM6Ly9pcHdh",
       "title": "UK Supreme Court Sets Aside Award in Optis v. Apple: High Court Must Reassess Royalty",
       "link": "https://ipwatchdog.com/2026/12/02/uk-supreme-court-sets-aside-award-in-optis-v-apple-high-court-must-reassess-royalty/",
       "sourceLabel": "IPWatchdog",
@@ -161,7 +161,7 @@
       "pubDate": "Wed, 02 Dec 2026 18:19:40 +0000"
     },
     {
-      "id": "ipwatchdog-8-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-9-aHR0cHM6Ly9pcHdh",
       "title": "Court Distinguishes EcoFactor but Excludes Moderna Damages Expert’s Reasonable Royalty Opinions on Other Grounds",
       "link": "https://ipwatchdog.com/2026/12/02/court-distinguishes-ecofactor-but-excludes-moderna-damages-experts-reasonable-royalty-opinions-on-other-grounds/",
       "sourceLabel": "IPWatchdog",
@@ -177,7 +177,7 @@
       "pubDate": "Wed, 02 Dec 2026 13:11:47 GMT"
     },
     {
-      "id": "ipwatchdog-9-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-10-aHR0cHM6Ly9pcHdh",
       "title": "ITC Requests Public Input on IP Rights, Other Factors for Section 332 Investigations Into Trade Policy Impacts",
       "link": "https://ipwatchdog.com/2026/12/02/itc-requests-public-input-on-ip-rights-other-factors-for-section-332-investigations-into-trade-policy-impacts/",
       "sourceLabel": "IPWatchdog",
@@ -185,28 +185,12 @@
       "pubDate": "Wed, 02 Dec 2026 12:15:23 +0000"
     },
     {
-      "id": "ipwatchdog-10-aHR0cHM6Ly9pcHdh",
+      "id": "ipwatchdog-11-aHR0cHM6Ly9pcHdh",
       "title": "From Molecule to Medicine: Why Drug Innovation Continues After Discovery &#124; IPWatchdog Unleashed",
       "link": "https://ipwatchdog.com/2026/12/01/molecule-to-medicine-drug-innovation-continues-after-discovery/",
       "sourceLabel": "IPWatchdog",
       "sourceId": "ipwatchdog",
       "pubDate": "Tue, 01 Dec 2026 21:15:19 +0000"
-    },
-    {
-      "id": "ipwatchdog-11-aHR0cHM6Ly9pcHdh",
-      "title": "CAFC Vacates Denial of Costco’s Motion to Compel Arbitration in Golf Club Patent Case",
-      "link": "https://ipwatchdog.com/2026/12/01/cafc-vacates-denial-costcos-motion-compel-arbitration-golf-club-patent-case/",
-      "sourceLabel": "IPWatchdog",
-      "sourceId": "ipwatchdog",
-      "pubDate": "Tue, 01 Dec 2026 20:15:56 +0000"
-    },
-    {
-      "id": "gnews-genai-litigation-11-aHR0cHM6Ly9uZXdz",
-      "title": "When Using AI Isn’t an Excuse: Lessons from Mercante v. Tarzia - The National Law Review",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2ZxeEhSRnlnZEhNbmRQMnpUVkllMVFNN2VReW1HLW5IdmZRM3BUMHpwMVJEWDhNVDEtNTI5NUJOOVRPOTVoR3pOSkxlRUEybWc4UUFoSURRcG9YOURZSTFLWS0zaG1adUZXVS1vMkhXNFByRDk0QmtFb3NOSkprOGtwZXByc1FSWHNta9IBkgFBVV95cUxPZmUzVTg0TncwM214MGZlR0YzNXY0SXhITXlzN25Kd2pCcnVKT290ZWJsTE0xczhyYkQtNkJLQzdBdVZXdjdCeWFQeDlzVmxMakh3ZEs0VGt3M2FaMWpkWjBpYVYtcHBJbHNSLW5qWU1oVlVtbGFULU9XX2ZsT3pwVEZJZE41SGNwbEs5TXR1aGdTUQ?oc=5",
-      "sourceLabel": "Google News — Generative AI litigation",
-      "sourceId": "gnews-genai-litigation",
-      "pubDate": "Tue, 01 Dec 2026 19:06:54 GMT"
     },
     {
       "id": "gnews-genai-litigation-0-aHR0cHM6Ly9uZXdz",
@@ -217,6 +201,14 @@
       "pubDate": "Tue, 01 Dec 2026 09:55:00 GMT"
     },
     {
+      "id": "gnews-genai-litigation-9-aHR0cHM6Ly9uZXdz",
+      "title": "AI in litigation: Update on Gen AI sanctions in 2026 - Norton Rose Fulbright",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWUs3ZmhHRHdpN3pQNFNMcTdlNzBMVWNJVTloYzRPOHVxWXYxQXF1WGx3a3BOV01MZFRveUtROHNncV9YMmhFU2JOY0JvS1BaT1NWUTZaX29aOWctREJ4VER2dlNqbW9EMkxoWWtMSGYwR0h1RlZjcGZNQkhjS1V1cHBXWnExQi1GT1Q3YV9Zb1V0WjJMR2lMY2p4Q3RmRnE1ZW43Q0NUVTNsYjBuVVpmUEhmSndScEZVRHdhSA?oc=5",
+      "sourceLabel": "Google News — Generative AI litigation",
+      "sourceId": "gnews-genai-litigation",
+      "pubDate": "Wed, 25 Nov 2026 04:57:34 GMT"
+    },
+    {
       "id": "gnews-genai-litigation-6-aHR0cHM6Ly9uZXdz",
       "title": "Gapped Deterministic Legal Tech vs. Cloud-Hosted Generative AI: Seven Trade-Offs for Law Firms - Law.com",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRHRDbldJejhDWVY2czJNTGZXX3hjYVFOOVV2WjhiRm9LX19LR0VzaTRwRGY2Z2dkR2ZieW1vQTRZZE5lU3FBVnJQQUVoSG5abWltcERFWGtRVzdHdnQ4d1J0UjZNNEt0c2x4c2U5SG8zbzhPS2N5NWFzc1NJcUdYT3cyYXQwck9YeE96UTVYVlQ0NXBlZk5VWE53N0poaktFMXltclBoczJHblZhNFgyaDFIM2JBLU85R0FmRkxBWHBBM2t2YlZSdWJlVXdrellNSzZNbQ?oc=5",
@@ -225,7 +217,7 @@
       "pubDate": "Tue, 24 Nov 2026 18:37:49 GMT"
     },
     {
-      "id": "gnews-ai-copyright-4-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-3-aHR0cHM6Ly9uZXdz",
       "title": "Third Circuit Ruling In AI Copyright Lawsuit Rejects Fair Use Defense - Legal 500",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWDZrR2I5WXRQWWdTazBmWDMxYjFZeFdkN1JpV0sxaUxSak9qcXlYaEs1cHNJX19Gd1I0WF9XVHoxRmRwcnhuLXR4Wnc4amtZOG4wSExqRUtwa25PRTZLUlBfbi1lbGNHLXJfcklUSnl0aVpSTTJJSldicWJCdDBlblM1d0dpaGJnNS15anM3eGhVRWJyNlFvb1hSaVRieXNEWjBPU2VSOElpOGNWMnB1Ym1UUW5nWlpicng0UGsxaTRfRHRiemYtNDlURjY5S0dKeW93aG5KaFBJakk?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -241,14 +233,6 @@
       "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-genai-litigation-8-aHR0cHM6Ly9uZXdz",
-      "title": "Privilege in the age of generative AI - Norton Rose Fulbright",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWFdhbXhxWUxONm1XbzdWZ0RqR2h6cGlLOTFyOUxiTTItQktWbzRUY2xNeDR2dDFFdGx6MlFBdHA0eEdQVzM4ZkFlclQzQlpaNW5xemZfQUtoelN1QV9ZOHNxeFBiME5YY3Q3VDNPWjVoUDBVOHBrNE11VUdHTVVKM3VmeHllRG12WHJ1NzhNc3Q5Sk1ONjV6amJzcXBTNnAyY0YwUjZPRGdUQQ?oc=5",
-      "sourceLabel": "Google News — Generative AI litigation",
-      "sourceId": "gnews-genai-litigation",
-      "pubDate": "Sun, 22 Nov 2026 21:52:39 GMT"
-    },
-    {
       "id": "gnews-genai-litigation-5-aHR0cHM6Ly9uZXdz",
       "title": "Your expert used AI. Now what? | Legal Loop - NY Daily Record",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORnR6anhUMzNTdzhabTBBVXJyYjNiTHZHZ3g1VWRyWWg3ZXBrWTRTRVNrLUZYZGRPNEN1TXBoYm9RUVJVMkJTUDJIT0JoYUZrcXB0UXlBemdsaDVaUGcxT2dqU2FXMmR6NlhhTDJTT1JUYnRsT1IxSFh5YVdWbTlZU1dFdGkxVnB3?oc=5",
@@ -257,7 +241,7 @@
       "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-copyright-7-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-6-aHR0cHM6Ly9uZXdz",
       "title": "DistroKid Hands Over AI Music Data in Suno Copyright Lawsuit - Law Commentary",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEtSblA3TmF6a3lLeFI5dnE1Vm8wekVDZkJqQlRGWjZiY21Cd0xrZXRqOHRJc2FuY2swSTZCTEZVTGRzQnNyQlFQdU8tR2tOZ1FqRGplSU9mRFlMcEdPLUZsV3hhVjhmNk9SY3dHUnNUVXkyM3g0ZDV5MmQ3OEt0RHk0c1djWTZsTnJCZ193?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -265,7 +249,7 @@
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-genai-litigation-9-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-7-aHR0cHM6Ly9uZXdz",
       "title": "Using AI at Work? Legal Risks and Practical Steps to Protect Your Business - JD Supra",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXk5RFE5c0ZwRW1fU2xsZjhJWjVDS2U5Y19VdGhnM3RFSkZWVkM0aUYtN0xqTVppbUR2Z3ZVaHRZUVFHMTZjN3lDYnZWVFphcnFmUjN5NmowT0ozQm9kd24zSlNKN3M5LUl5MmFTTFhQcnh3dlZZUVlza3ozM2xsSg?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -281,15 +265,7 @@
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-insurance-11-aHR0cHM6Ly9uZXdz",
-      "title": "Cowbell Introduces Standalone AI Liability Insurance to Address Agentic AI Risks for U.S. SMEs - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeUM1TmxKRE1vSXFxSmV2b0N6WHpvOEpJSkpkMFBUN1RlNGJma1MwMWMwbk1PYzJVY2ZWQV9MRVIwei04T1MtdmktQl83ajhQQ056RjJfVmhjbnBaVXF0emE3SXF2Z2VrRUlJSXcwNmVfRlNaT0pGVXpHVE12NnNoNERUaWF5a1VTdDc4dEptRV9UYWphdm1NRjREQjdHcE51bHI0cFg3Z2Vyd29rejVIT0hXY3FBWWNaN3FyVzRtQWFRUUNpSTl6OTMtM1BoQQ?oc=5",
-      "sourceLabel": "Google News — AI liability insurance",
-      "sourceId": "gnews-ai-insurance",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "gnews-genai-litigation-7-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-8-aHR0cHM6Ly9uZXdz",
       "title": "McGuireWoods’ Greg Hawver Speaks at Harvey FORUM Chicago About Legal AI - McGuireWoods",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGtVTnRtOVI5QXFhOTdEZm1YN1ZaVG0wWUNUTUhIWkFsSWtjN05HblVUdFFGX29STUdTaGFTUWY0c2JHOTEzYWwxSmFCcUZ2VjJIV3NxNlBOR2VQOVl4ckZhakljaV9ZOHZNSFFzZXJWM1NyNW9wUG1Pd1ZDVE9zSjlWWjBHY1VoeDZReUZJYV9yLWx3OTRCY1ZadURPT3dZVnZPUC1qSEZyNVh0VFA2UG9rUm5NZmNTNFl1Y2VHWHEyOUMyci1r?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -298,16 +274,16 @@
     },
     {
       "id": "gnews-ai-insurance-3-aHR0cHM6Ly9uZXdz",
-      "title": "Cowbell unveils AI liability insurance for small businesses that deploy AI agents - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcExlLVNfRlNMRTdiUHczTEZPQktjRE9tMU9lNHZUZXFmN29vQ18wU19tUllhS2Q3T1Q2SkwxQUllQmFRaU5XcXNOa0dGUDd3eERua25xc3NTd0tvU294ak0zUldlMnNkbnlhTkNmaV9FTWwyYnVsNS1YbEVlY3lGU2dFRlZTSDdpcXFPMEJidDNrZ0hQa3l3Z2ZOZkJESktja2dnb1c4VDRJY0dUbmxZMXBhc2U5MjVPTnc?oc=5",
+      "title": "This Law Firm Just Bought Malpractice Insurance for its A.I. Agents - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXFuOUJSYi1iVEUzaFZ1Yk90dW9TTldVaXpyNXpoUnJqMW9OTEkzZVNOdl9yVFFMTi1Nb1RLSERwLTByY2J4SXlqWVNRY3pfZG50TnZTdzJUN3Z2ZVEzcVFuQ0VNX2pBRWdjaUJMNEJtQUI3NC1nNURiOGMzbEt1V0M1ODlRRE5iTHFVQnJUY2s5YlFhaG45MjdSdDBrR1VYSXFVWnRoWUc?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
       "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
     },
     {
       "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
-      "title": "This Law Firm Just Bought Malpractice Insurance for its A.I. Agents - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXFuOUJSYi1iVEUzaFZ1Yk90dW9TTldVaXpyNXpoUnJqMW9OTEkzZVNOdl9yVFFMTi1Nb1RLSERwLTByY2J4SXlqWVNRY3pfZG50TnZTdzJUN3Z2ZVEzcVFuQ0VNX2pBRWdjaUJMNEJtQUI3NC1nNURiOGMzbEt1V0M1ODlRRE5iTHFVQnJUY2s5YlFhaG45MjdSdDBrR1VYSXFVWnRoWUc?oc=5",
+      "title": "Cowbell unveils AI liability insurance for small businesses that deploy AI agents - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcExlLVNfRlNMRTdiUHczTEZPQktjRE9tMU9lNHZUZXFmN29vQ18wU19tUllhS2Q3T1Q2SkwxQUllQmFRaU5XcXNOa0dGUDd3eERua25xc3NTd0tvU294ak0zUldlMnNkbnlhTkNmaV9FTWwyYnVsNS1YbEVlY3lGU2dFRlZTSDdpcXFPMEJidDNrZ0hQa3l3Z2ZOZkJESktja2dnb1c4VDRJY0dUbmxZMXBhc2U5MjVPTnc?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
       "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
@@ -319,9 +295,33 @@
       "sourceLabel": "Google News — AI copyright lawsuits",
       "sourceId": "gnews-ai-copyright",
       "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "gnews-genai-litigation-11-aHR0cHM6Ly9uZXdz",
+      "title": "Is Training an AI Model Infringing? Tulane Law Professor Brian Frye Breaks Down AI's Legal Battles - Tulane Law School",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTB6LTBia2xmSVk3V3RvWE9OM1F3UUVDYVFRMzJXczBRR0RDQXk2N21McmFkd1h4aW1manhMTWNseVZpU1FuanI4bnFwamZfSjdZOU41blI5aDU1S2pnalJxSUpidU84RXNDNXYxVXhWOHNRMS1yNU03ODdTY1d6UE5nT2g5R0ktY1dnZS1TM1N1MDlYRnlNNkRMdVV1Mi1RRnk3WGNsemtUQ2VaUWd1VVRwTTZfMWZqSFE?oc=5",
+      "sourceLabel": "Google News — Generative AI litigation",
+      "sourceId": "gnews-genai-litigation",
+      "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "gnews-ai-copyright-7-aHR0cHM6Ly9uZXdz",
+      "title": "Rewriting Copyright Law for Generative AI Would Hurt Everyone - Electronic Frontier Foundation",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTC0tT1RhcVpfUTlSNEZOaWZUR1owRkNIQzExTnpzTk9lV0E3dWpYZmEtVjQ2WFhkQUY3bmswbFJ2SnNIdnFZbWUzZm13YzM2bGJ2TDNQbmY0X1V3aW51NFVhUmdWSlBGN3dtVXVYMkJTOVdvZk5YWk9EN1VYbXVXUDVNMDZXZzZCaGNtMUtSd1dKb1pKSHNic1ZtZw?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "id": "gnews-publicity-ai-7-aHR0cHM6Ly9uZXdz",
+      "title": "Bill guide: New Jersey lawmakers take up four AI safety proposals - Transparency Coalition",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZHQU9INUJyVl9VSEZPbnktNmtMSnZLdURPaF9VMWw2Y3NRd29BajdRYjZCd2ZUU0s2Sl9hZ0ZiY2NCbzV5Q0swUDEzRDFfU0R0cmtrZ09hY2Fqdk9RejBMS2RtazZaYjlxMTAzcVlMbFFyTVhZQzBjRVdHZXJ0M2xCd2ZFOS00NmRZ?oc=5",
+      "sourceLabel": "Google News — AI right of publicity",
+      "sourceId": "gnews-publicity-ai",
+      "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796556461193,
+  "fetchedAt": 1796585299881,
   "errors": [],
   "sources": [
     {
