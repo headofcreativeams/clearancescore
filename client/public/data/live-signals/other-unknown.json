@@ -3,24 +3,19 @@
   "caseLaw": [],
   "news": [
     {
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - myMotherLode.com",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZFB4MEFfNWwwTWtrWVg3NkViZFNsU2h0SktIWVlncmZ1Um0wNlpoS2xrWTU4cjFIT0pPbUYyMzFJcDNQdXdVS21pYjJmV0ZnWDJmYVF2bnkxaUd3RGd3c0dIVmM5MDhIa2pLVkk2ZVliYmRwSl9xVWJ2U3Z1dGZUeHdPaVVEV0E4cU16cUNuTWJ3Q0p2T3VfUFBlTDloc2p1N0wyRXFkUDdDX3c5MHdHLVo1NldkQnZ2SkZVSVp4RVRTd0VSS0FqY1pVbERnOHdaejVPMzVJS2YxMHE4Yk5yV2RNVFTSAeoBQVVfeXFMTzFXZWJiaUd4bUdVMktXRFZIdkZra2RoWWNvaTFSOGRHa2JBQkxkd3pDd3M2SmcwRmNIeGMxNTJ5bXRpbHJmWi1LdkMyRUdJN2FTRFlxUHVtM2pwLU54MXlZeUVaNDNZNFNlMXFEaU1xcUdaREgwa0JaVkFlcVJhRjVodE5VNW5vQ0hrRGVROFg5dDNfMmhJMFBxNFhPUE1jZVN3NnkwSmxDWDMydWFSRFVBckpXbnREblBZbDgxYzhqZHhMamV0N0lSZVVMZDJ6VEpVM1VTNUg0aVVyc2FHTE92VUZ0b2d1Q1d3?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 23:02:09 GMT"
-    },
-    {
       "title": "Open AI hit with lawsuit in California over Hugging Face rogue agent incident - SiliconANGLE",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJNYm9lRUt5Q3pTQUt4bTVZLVROdldSUmJObllCRWpEb1g1WkVUNC1SR0tvc3d0M0k3dnI1SldIcXBLZlFpUTVFS0I3SUdtNUxWeDlIMFJaVFpOMEVhSnpwa2daTzAyaUFOQmJ6TE8xZFZyZ1VKVzcycTZSaWdqM2RDcEphOEVjQTRKMWdsZGItLWlMdWthNV92QnZtTDhDdjVVdDFidkFoMEhnR2VkZWhXQ0E?oc=5",
       "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "LeBron James sues makers of AI sports-betting app, saying they used his likeness and nickname - KMBC",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15dE5PdWwxMk9HVGxHck5pZ2k3M0N2NmZ5eC1wbnBqQUhTU2NYX1R5U09TcUJWVm5XYjlPSy1hMTZvUlJ3QU1hUEY5U1lWdjZxVm8zeEFRMFBlSFFQaWhULVFoWGNiVmFTUktYZE9ueTZvOFdEQklJMmRra2stdw?oc=5",
+      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title": "Melanie Mitchell: The Dangerous Unknowns at the Heart of LLMs - The Yale Review",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IdkRSeUgzQzNjNTE0TnBtakRzWUtLNGJtTnRQQ1dQYUJVRmJZeVBEc3RUeHN6MVVNM0NTalF0SVhsMnhJUFRTYURpNkhDX0xSU2lqanBvRTh0WHpLclJuY21hSTFKUWRleTFicW5reXVqQVNqY1E?oc=5",
       "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "title": "LeBron James sues makers of AI sports-betting app, saying they used his likeness and nickname - Boston Herald",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Ua2hYNDVSc0kxdTFFNVdEUlVfNFMyM0s5VldDUjIyYjRUUG01VmxIdlVudjNJMHNjV1ZwMVpKWThjX2R2VzZGR3hsYUsyYTBaeEJJNGN4RUM5bURlYXoySVBvQlY5SU91Mnl3YVNsdkNMcS1sM3BBdEY1SQ?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "AI Bots Stole My Music - Philadelphia Magazine",
@@ -30,6 +25,11 @@
     {
       "title": "‘Unprecedented’: OpenAI says AI models autonomously hacked another company - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWl1M2pOZE5xZlRtQUFKR1U5bDJKeTAtS2JLS201aTZ6dS1fcm9aYWlZR3BXalJpY21KNk8yQl9ldTJxdHlWNEh2dVN4S3MtRTlBYUxRYWNrdGV5YjIxcEVMRjhnZS1HbTNnQnFYYWZnMmlHVlNxMmRub0FZaEFaNEc1eG5PMF80YnNMMVZhRzZCTmxmVmhacFZPamZrQUhMX0ZRd1JRbUljT1NRcHIwUDl30gG3AUFVX3lxTE5FczYtUTZKSk1jNHJpYWtyVHdJbTY2QXROWnNxN3dhektwMXZRZzRSM3p3eGJ4TG5DM0FvSDZBbnZDb3BJa1lDMGlTcTJpX3pKc1NFRHFKcUZXZGU0TzNSWkFzWENzcDEzWTd0M3o3YThkY2pUU0Y0VG5HdDVDajVUbWoyY1BLMXNYR0VmcFdKTmRQcnlKeWFtMEZFd3JhVkZWVFlHLUdIQ1A4eEctODkxN1I5aEtCaw?oc=5",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "ChatGPT maker OpenAI says its AI technology acted on its own in an 'unprecedented' hack of Hugging Face - ABC7 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNEtTV29RNktEVDNid3p2NldvajJlVFBudnRxTURGVzdxQ0hKaUtMeFZwTWdWdzRuVG1qbWkzNnIwZklqckw3NTUwMWRGbjNHMUY0TUIyNkJOdzVjcnppQkVvY19xVElxVDAzRjNuRmJFRmNma3M0dVgydXpVdllvdnB6N1hxdER4V2dkMFBsOUwwa0NqSElIUnZqUW9XT0prUXgteU5veDhncVN0bEpUVFNhY9IBuAFBVV95cUxPMTFVZXNyOVplSGdVVUVFOVZJRWZfYktDRDQ1RjlwRGt0dHRmMzFiMWZjbFd4M2NpQ1JvRmE5Y0tzR05XcnRoU2lzdnE2ZDdkaEtoZFp2a0VybENSSFZrZnAzUFNybGM3RFN4SW1ueXhuNkVtRC0ySXRnR3lmTVNsYWlaY09CRWhydVdpUm9VcW1IX3NEMUlTbG5VUS13MTlVUEpnb2lJV0l6ZEQxdnJhRE05VEJscGt1?oc=5",
       "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT"
     },
     {
@@ -43,7 +43,7 @@
       "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796638969347,
+  "fetchedAt": 1796687926776,
   "errors": [
     {
       "source": "CourtListener",
