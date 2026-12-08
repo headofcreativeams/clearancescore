@@ -3,6 +3,11 @@
   "caseLaw": [],
   "news": [
     {
+      "title": "I compared Gemini Omni's new video tools against Runway and Veo; only one won me over - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWlwelZHNFRnTGstRTk5Z2JJRzlVRFNxajhrWE5yZ0NoanlnVWFlaEJYU2Q3bi1oeDRGc1NjZmQ5cjkyQVJwVjJSSG1reHBHem55akVsQTJrZGNEXzVET3VNVHZRMjU3SVM1eTVxTUxXV00xVWZRV2RtMTVJYnZxNDlhQTB2d2NtLWRLTjV0MA?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 18:45:10 GMT"
+    },
+    {
       "title": "AI Video Generation in 2026: Complete Guide to Sora, Runway, Kling, and More - explainx.ai",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOFNtVHBJRFo2Z1ctMXpTdUgxc1hXQm16VkV3aXh0d3ZyQ2VrNEFyd0JMdjlUV2QwSXU0SzJxbFVMUkZWaVZDQ2gtaDhib0czUXdWUGdtNTJKZ25pbGR6N1N4bkJZXzlDMFBfaHVHRTdxUFgta2V3NUxtQjVlV245S2dGNE82OHJWNEE?oc=5",
       "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT"
@@ -36,14 +41,9 @@
       "title": "Runway releases an impressive new video-generating AI model - TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTNSM0FJa0xTN3d3N0pYOEhTOUpNMHpZWWFzMG16QldQWktUSXZjbUpTSThxUlZXUWYtOEpaaF9TY3p0aHFXRWZOY21zZDF5Wnp6ZW01Wml6ejJ3cVA1Q3EwZVVwY2d3MVdxSnBvZjV4WVpROVZYWU5jMHI2ZHJ6b0RzeGs5ZVEtbllrZkhsTG5qOUVwYzBuaENn?oc=5",
       "pubDate": "Mon, 31 Mar 2025 07:00:00 GMT"
-    },
-    {
-      "title": "Putting ideas in motion: Redefining AI video with Adobe Firefly - Adobe",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlNVZXFaY2ZmTlA1UV9QWWlqRmdMM1A5UFRac0FKSld2Wk0tZFlXSlVFSHJKdFRqSGdJa21mMC16aE9uTFY0R0pLSUdSc096aDRHNzJXbTFfc0l1ZGxvZVZEMHBoTll1UHBTTDMxNzltZm0wOFBod2JNUzBlenRzbEdKX2ZkSC14ZVRnNVhzOTRERF8tb2pKSmMtWGdmNHZhR2p1UlpiYkJjeTQ?oc=5",
-      "pubDate": "Wed, 25 Feb 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1796726118984,
+  "fetchedAt": 1796767521456,
   "errors": [
     {
       "source": "CourtListener",
