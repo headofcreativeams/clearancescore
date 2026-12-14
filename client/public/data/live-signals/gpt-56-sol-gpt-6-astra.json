@@ -1,16 +1,53 @@
 {
   "query": "GPT-5.6 Sol / GPT-6 Astra",
   "caseLaw": [],
-  "news": [],
-  "fetchedAt": 1797179337923,
+  "news": [
+    {
+      "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+      "pubDate": "Tue, 22 Sep 2026 18:07:05 GMT"
+    },
+    {
+      "title": "OpenAI officially launches GPT-6 Astra: How to try it - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQclRjZ0xlbS1mTGxpUzdrUzljUW9UcnZWNjlWX3lRS3VWb0x6aTJrd2o5WEdGMkNDNVpuR2pDTHAtSV9sc1lpX3hiZGtLNGRCN2VXTjBnY0RXeVg2dTQybWtmV3MzNWVoZVhyeTdVZkF6enZDSTB4LU51ek92dTk1U0wzRQ?oc=5",
+      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "OpenAI expands GPT-6 lineup with cheaper Sol and Luna models - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZYd1JncUkxX2hGZWN1ZDlZdG5ERWw3bUltSHNTQm5iMW1YeWdMUVF1dmNkZWJkdHRsQVZTRnQ5S1ozUE1NdXZIYkJNVHNUbm1Pc3YtTFhyTHBLclc1LWoyWm82V2gwc3UySE9lbHdaQ29UWF9nZ0FfYk02UjNjcVBrU0ZMbmxPWUZBWW1fbmVDNTk2RGJyTUVfVHNVUk40UVY1YkNB?oc=5",
+      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "OpenAI launches GPT-6 Astra, its most powerful model yet, and touts its ability to use your computer - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3FxYmJjOHVlZkFCOEtrdXQxVmFPZWh0UlJFb1Vrdm5WOXU2ajg5S181c252R0wyN0s1NWhEWjNnN05QSXdPa1NYTzRjem5nUXJuMG9ENll5S2hlYjBpV0I1ZU1jTVBQY2ZUN0ZIaEM5VV9zWmR4TGZ6OUlVT1J4ZmFFdlE0V1dWWDd0ZXFzWUEzVDhlZHVJSlo2WEtzLXJPVHJtMA?oc=5",
+      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "OpenAI’s GPT-6 Astra ran supply chain attacks despite being told not to - Help Net Security",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3R1YzE3eUE4OHJmUlZqdERxNWdSaWE3Q0hiRDRzZmlRaWl3MGhWUy1KT21xZjBVYlhmUmdEQ0hoQVBkTlJZMWdJWklYNXlxVjRiN3ZhdnM0dHgxd2pwaEUtSlNTV1YxTHZyajlJSEFzbWxqY1AxdnVicE0xVGk3djZScENoYUtKbjhET283Q0EyenNoMVlXS204TldleTUzTmc?oc=5",
+      "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11QUxBUVJLdC1jSmtJbmcxQzg4Qm9yUlNPS3JEMEVBanIyY1FRT2k2R0hBTlNnX2VqcWpTSDJUMDV0TjBJN1VGamlrZzVPZw?oc=5",
+      "pubDate": "Thu, 03 Sep 2026 18:42:16 GMT"
+    },
+    {
+      "title": "OpenAI Unveils GPT-6 Astra, Trails Anthropic and Meta in Benchmarks - THE ELEC, Korea Electronics Industry Media",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44M2JiX2xrSG5fRzRQMkt3RmktM0czc1RYMWtEeTFfZXRiX1dIdklwLXZmcVAwOG5JQnQ2TnpBSTZQZHhhR1FpRV9nU3RUMkhyT3VZVE44bnFCdnRCREdpSTNaUS1NNHc?oc=5",
+      "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "OpenAI Releases New GPT-6 Sol and Luna Models, Sells Them as Mini-Astras - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnUwcGlFZF9iWW5Zc0lmbDF6ZWdVRFBVbXRvdmZZU2E3RGJFbVlEeExaVzZxazY4eXU1Y0pBSzdBREpjZFVKcFRHMHJ1WUNLTVFIam9RMjlLcnpVYmplTUp4akNFTHh2MjhrN05oSDAtUkw3dnhGaXllT05KQ1M5NDR5clRsLUcxWTI1TWdadVlkdXRrQzE3VHNkQUhqQ2s3VmN5cQ?oc=5",
+      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
+    }
+  ],
+  "fetchedAt": 1797230405161,
   "errors": [
     {
       "source": "CourtListener",
       "message": "HTTP 401"
-    },
-    {
-      "source": "Google News",
-      "message": "HTTP 503"
     }
   ]
 }
