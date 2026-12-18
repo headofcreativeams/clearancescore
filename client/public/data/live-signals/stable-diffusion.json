@@ -1,53 +1,16 @@
 {
   "query": "Stable Diffusion",
   "caseLaw": [],
-  "news": [
-    {
-      "title": "UK Court Rejects Getty’s Appeal Over Stability AI Lawsuit - PetaPixel",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjlmWU9OdGV3VGZtX2F6ZjhvbDZVX002WTNyblI2ZVpVNm1QbzhUQlp4OExiNF9MNGpuUzhwaVEtSGMtRzVITGNaWVBTc2VXWFJuMWdoNUluY3JHZU1FUXR0U2M0OXBlMXJ2emN2TVNBQXBSSm1nNHRJdl96c1VvM0E5RkppY1c0OW9xZTlwOWpzZnVu?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 15:36:14 GMT"
-    },
-    {
-      "title": "Getty v Stability AI: Court of Appeal rules that Stable Diffusion model is not an infringing copy - Veale Wasbrough Vizards",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX3NuQjhwQ3p6SWl4SF9MQWxVQlhMVWc3UnJ2dGtwOTB4SldITU5odmM5VV9iWEFBME10TzRrVDhfV2VsYzVoa0R6b21DYXJoU09abjFjZjhkNXdvQ1dBTzlLZXVmcDJLbXJoaDFOaXFzUDlkMEpwZzlyTW1QaUNCbV8tQ3hpcUhLQnV5NmRiWC14RWNGYlNOLXFJdC13elVXcHFzU251UlZscDRicDNQMi1idDFPTTRSTnNKaHdNbll5RmkzaW9LTks1QUNwbEVsd1BJ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 16:13:25 GMT"
-    },
-    {
-      "title": "Getty Images vs. Stability AI: copyright explained - Winston Taylor",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkNnTnRGNGhUNGFPaENodi1LWWUwMHMwa3pDdzZ0MnZPSEdwdDZrSTkxNUF3RmxDZ3V6U1hwbFJHNzBJNzhqdG1OdU8xbGU2ZXpHOWU0SUZjaFhISTBaSE5HSVBUNVVrZ3V4dUZMckc4MlJxUG5OM0NEeWJpX0YtVTBwV2pTMF9SUjRYQVBXSkI?oc=5",
-      "pubDate": "Tue, 07 Jul 2026 12:34:49 GMT"
-    },
-    {
-      "title": "Getty Images loses UK appeal in copyright dispute with Stability AI - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVJuRHdCblFKVEtpWlc1R3BjaC02WENlVW9IUmNvbnVMQTZfSFhRc2lzOXl2c0w4alpyVmh3VWlZN3hVZFRPZHNsQ3ZDOVgzUVdjZ1RnQUZtaFZwdDlnQWhPby11eFFSVVpxZ3p1NVVYOGZXZWNjRFVfcjA0TktodGhmanZSZUZiZkFDdGpPM3U0aGxiRGdLQldybnZKbVJET3BrcEhNcVZlQQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 15:29:28 GMT"
-    },
-    {
-      "title": "🤖 AI trained on Getty’s photos. Getty still lost its copyright claim (here’s why) - LittleLaw",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcV9nN1hMTjhsb1RnTnNjdkNoTlFSN1ZNN3UzZUZOdHN1UFJPNXE2Wk55RVZwZGdEcktUam0tbjRTZnctWHRDSlF6am1Zc055eDc5Z0c5QmF4d2JBTEVGY2x3aHBwc2o4WDBoYmdINzJieEsyZXo3b19RRjFxRk96amR2WmVfMTk2VXQ1bnVsSU9RaUhzOGtnMlVYVk9fZng0dmNIYg?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 13:21:00 GMT"
-    },
-    {
-      "title": "Getty loses UK appeal against Stability AI over Stable Diffusion downloads - PPC Land",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUJxU2dSLVlOaEUybzFrNFY1YVJPZVpETG9aaXoyaFdva3lHRExfSVkxM1Q3LU5zTnFpUmRoVWdaUU5pWWdoTy1qclZ5aGdOZnFZQjJsV2ZXMUt0MnFWN0hXenJFeWQtbnJHSHZwcFQ5QzBXYi1tN2x6eVZmVU04UHZ0N3Z3T0xvZTE1bjB0M0RYcFdST1FR?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 10:36:53 GMT"
-    },
-    {
-      "title": "Getty Images loses to Stability AI in UK Court of Appeal - Canadian Lawyer",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSTNMX0JERXRiNHc4WjNYSnlIcjAxRGZzdXhfUHJRZ3FDajB6bzl2eWxvdnVXbGlmRDBkUEVuUDV5a01mb0FfWlJPSXYzS0M2UmdlLU9ULUlGQkNHZ3I3XzV3bm5aNUpiQlJ6ZjNRVG9OZFBKZ0R0TTB1U1hfT0RMa0JIaFdWYU9Bc1hmeU0wY3pJUHZmQUp0cE1QaURpWXg1a3NXeGRyR2ZEMEUzaDNtY0ZTOW42SlE1OVJFXzdfUGVDQm9LV2xZU0l3Q19zN0E?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 03:10:54 GMT"
-    },
-    {
-      "title": "Getty Images loses AI copyright appeal in ‘disappointing result for the creative industries’ - Arts Professional",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1J2dnBZNTlOZjYxSHFnY296eGRRb01pQXNaTHV6dGlPSWdoQzFjbXp2YzBoVFliaVRhQjlLenNkZWtlcGs3R1hZc2NZUVJmeEEyS3A2T0ZqUFVkVVJMR1FtRUxRVjNOU085QzZRVWpzcTV5QXZDU2hveUN6eDYyU1RRV0l0NWlUS0FFNlFxM2VlMkV2Um90b0M2Q2NkMzNmcWxhYm81UHdYLVBueUZvbFZQYzZUdlM2WEVXQkhwcjE1Qng2Q3RsdnB3?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 13:52:02 GMT"
-    }
-  ],
-  "fetchedAt": 1797581719670,
+  "news": [],
+  "fetchedAt": 1797606473676,
   "errors": [
     {
       "source": "CourtListener",
       "message": "HTTP 401"
+    },
+    {
+      "source": "Google News",
+      "message": "HTTP 503"
     }
   ]
 }
