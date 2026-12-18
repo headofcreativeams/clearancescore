@@ -1,12 +1,20 @@
 {
   "items": [
     {
-      "id": "gnews-ai-copyright-5-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-6-aHR0cHM6Ly9uZXdz",
       "title": "Judge Questions Authors’ Claims in Anthropic AI Copyright Suit - Bloomberg Law News",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOG50b1BOMHpoRDR0NGdNcXVTNTVlTFZScnNkMUcxanJFbnBGcWlqa1Qtdy1UdklyYnZXblZEQ0NQVnlaSnhHT1Bnd3RKb1Jnbm5aVWJMcHFjeUJ6VlhZek9SN0FBZElXVFBPUjJ6OXNqNDVWaUFGUjc5eFlZSXVRZlI3eW5RRkFjNVVnV21sVjJpRElQWVNyNExnNFlnOFE?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
       "sourceId": "gnews-ai-copyright",
       "pubDate": "Fri, 18 Dec 2026 01:34:00 GMT"
+    },
+    {
+      "id": "gnews-ai-copyright-4-aHR0cHM6Ly9uZXdz",
+      "title": "Fraud and Deepfakes, Not Copyright Suits, Drive Most A.I. Losses Reaching Businesses - Risk & Insurance",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTRfaHlJcElhaU5ISmxBNVdYbEdiVzctendnWXJxXzhtOUhRaHZQcGFBMHAxVHRMT2tPSElsM2hGZmp3QjBrYUcwNDZUcW9YbE1sNHExMGFFTmxEakQ1NXZ1QWJlb29xLWs5X09aVFBUQ2lya1gtYWR4VHB6RWxVanJjckZJT0hla1E2X0thaVlSWVJ1dWVRbU9TTDF2cFFJU2NaUU5VZGc3VEM5S1pEWg?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Thu, 17 Dec 2026 23:06:41 GMT"
     },
     {
       "id": "ipwatchdog-0-aHR0cHM6Ly9pcHdh",
@@ -25,7 +33,7 @@
       "pubDate": "Thu, 17 Dec 2026 21:48:19 GMT"
     },
     {
-      "id": "gnews-ai-copyright-8-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-11-aHR0cHM6Ly9uZXdz",
       "title": "Newsweek files copyright lawsuit against OpenAI on behalf of news industry - Washington Examiner",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnhaUHJjaUZTMnN4R0VwWDduM2FsNkdMbGJZTEJ5UmMyejY2ejZsOTMzdHdXdE16eUdKWV9LZG8zbVNKa01maUNaeDJicWpQX1VJTWRNNXhPSnlQaEV0aXY2TlkzR3NzN3ZHNHZzNUFxRDdidWdHQmJ3Zi00eGh2WF9Ydk5kcWxTRTUtelJUdG92bmR2djd4d3RLa1BwenBORWVWNmU0QQ?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -47,14 +55,6 @@
       "sourceLabel": "Google News — AI copyright lawsuits",
       "sourceId": "gnews-ai-copyright",
       "pubDate": "Thu, 17 Dec 2026 20:42:10 GMT"
-    },
-    {
-      "id": "gnews-ai-insurance-1-aHR0cHM6Ly9uZXdz",
-      "title": "Anticipating Artificial Insurer Defenses: Maximizing Insurance Coverage For AI Exposures - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzAwN19RbFE4dUJ1QzgzemlZOVZqUEgyZTh5SndhOTBzak1QY1ZJVWJwRGh1QlN1Y1lybkhsbXlZbV9SQnh6MDVoWXY1OU5VZThwRVVVTGZGTzZZb3gzNUhkUFNocTVweXFDaUwteDIyTlM3dEpPLVlTUG5JYXdXMDBoMEkwbDQzWmN0LWpnOVJPNHJZcUVuclZ5Mk5saGVZV3VCV2IzS24weXcxd2k3bkdIeTJ0cmpQS2xmM2RGYkhUaWZjX2laalJJUG9ZQlpMSGtTdnFINmFsRnlGV0ZWcDJYM18?oc=5",
-      "sourceLabel": "Google News — AI liability insurance",
-      "sourceId": "gnews-ai-insurance",
-      "pubDate": "Thu, 17 Dec 2026 18:01:16 GMT"
     },
     {
       "id": "ipwatchdog-2-aHR0cHM6Ly9pcHdh",
@@ -79,14 +79,6 @@
       "sourceLabel": "IPWatchdog",
       "sourceId": "ipwatchdog",
       "pubDate": "Thu, 17 Dec 2026 14:15:06 +0000"
-    },
-    {
-      "id": "gnews-ai-copyright-6-aHR0cHM6Ly9uZXdz",
-      "title": "Fraud and Deepfakes, Not Copyright Suits, Drive Most A.I. Losses Reaching Businesses - Risk & Insurance",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTRfaHlJcElhaU5ISmxBNVdYbEdiVzctendnWXJxXzhtOUhRaHZQcGFBMHAxVHRMT2tPSElsM2hGZmp3QjBrYUcwNDZUcW9YbE1sNHExMGFFTmxEakQ1NXZ1QWJlb29xLWs5X09aVFBUQ2lya1gtYWR4VHB6RWxVanJjckZJT0hla1E2X0thaVlSWVJ1dWVRbU9TTDF2cFFJU2NaUU5VZGc3VEM5S1pEWg?oc=5",
-      "sourceLabel": "Google News — AI copyright lawsuits",
-      "sourceId": "gnews-ai-copyright",
-      "pubDate": "Thu, 17 Dec 2026 14:11:23 GMT"
     },
     {
       "id": "gnews-ai-insurance-3-aHR0cHM6Ly9uZXdz",
@@ -153,7 +145,7 @@
       "pubDate": "Wed, 16 Dec 2026 10:58:24 GMT"
     },
     {
-      "id": "gnews-ai-insurance-6-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
       "title": "Redberry Launches AI Agent Liability Insurance with Risk-Based Pricing for Individual Deployments - Cybersecurity Insiders",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaUVyR3F6Z1BCcUQ4RHZERi1FU1ZwcW1hVG0xT0RNanFsVmhPNDA2SHYzQnk2RnhGcjFGaUdHRDMydkdrazdJQmFNTUZxcDA5REV5NC1HRk5CUDlBRm9GREJaY0lNZXFPSkxFaHdTNEFQN084WU9ERUd1UDROZkpfWXJ3MFhhT2dFZjVuUDlFMnNDUG9VSXNtaThibUcwaG5wOVIxaFUtTkJDX1lZX1dvQnl1Q013ZUdZWjhGTkp1ZXdpc2VPUHZON1VXUE50Z0NEOTY0?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -193,7 +185,7 @@
       "pubDate": "Tue, 15 Dec 2026 17:15:07 +0000"
     },
     {
-      "id": "gnews-ai-copyright-4-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-copyright-5-aHR0cHM6Ly9uZXdz",
       "title": "Skyhorse Charges Elon Musk’s AI Company with Copyright Infringement - Publishers Weekly",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmtfOWdvbVRXamRNck8zZVVMY1dvSmdDazRvMndmVHBtMmp2NEtGelEzbGlhRkpwOFFJbHp3NXhRLWpmeUlJRmFYR2lPUTlSQ2FlSERFaWJWR2NBMExjdVZFbzEtNExoV3NrY2J6ZXFiaHlUMTR3NXlTWjFEdmg4Wi1IUGYyY1BQV3RZQU10b0g0V2VuSThOb2VsMzNoZjB6YUZCd1U5el9qUWd0OGlmaE5qT3NjQTE4ZUtEQi1ZS1lrOHhqRzEwZGN2TV9PNGVUMUFGcEdyRFF0UWtISEE?oc=5",
       "sourceLabel": "Google News — AI copyright lawsuits",
@@ -201,7 +193,7 @@
       "pubDate": "Tue, 15 Dec 2026 17:13:22 GMT"
     },
     {
-      "id": "gnews-ai-insurance-2-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-1-aHR0cHM6Ly9uZXdz",
       "title": "When the Bot Breaks Something, Will Your Insurance Pay? - JD Supra",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUE5GbFFLdWxNdU1kM0haSlRpWDZoVHJWQVhMOFBkeXJyR3NaaERydmotNEpQRTZNY2NPcVY0bG1ncUd6WEZ5OF9DMzJRRWNMX0xQSUZibmtOeW1ONEloRkYtTFAwcmRQdHkwSE5lbjA2b0gyc1pEQTZWNFBEOG43LWdYSzFYeXpPMHc?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -209,7 +201,15 @@
       "pubDate": "Tue, 15 Dec 2026 17:13:02 GMT"
     },
     {
-      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-11-aHR0cHM6Ly9uZXdz",
+      "title": "Ollive AI Launches Insurance Layer for AI Liability Using OpenAI Decisions API - FF News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOFVkUDBVN2laX2R1blVQLWk3Q0ZtcEVha3J5aHNmQ2h6RmpqWXhxUXdXWTh5OHo4VG5SaHg2WWhZQU44cTNYRU52c0NNbUJ0NjA1MXd0MTk4UUF6YTdibXhXamZKenJmb2tSQjJVOG9lNVlBSHlhWjAwbk56ZXd1MWM1YUo0Sm9fUjlDUmE3Q2h0cUJaaTc1dWZZRFpLQQ?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Tue, 15 Dec 2026 16:59:54 GMT"
+    },
+    {
+      "id": "gnews-ai-insurance-4-aHR0cHM6Ly9uZXdz",
       "title": "Frontier AI Liability Insurance: Can Insurers Manage Catastrophic AI Risks? - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55OFYwWUc3clhQamxsT09qdzNoazUzNFVMYkpMV1dDWS1GQmdGQkNKdWVEbVcwUkVFYkZjOWVpZjlYekZiT0xsQWNqTnZPQ2pJblptWnQ2QXFOMzhiMFhMVWQ1aw?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -249,20 +249,20 @@
       "pubDate": "Mon, 14 Dec 2026 17:15:13 +0000"
     },
     {
-      "id": "gnews-ai-copyright-11-aHR0cHM6Ly9uZXdz",
-      "title": "UK Court Rejects Getty’s Appeal Over Stability AI Lawsuit - PetaPixel",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjlmWU9OdGV3VGZtX2F6ZjhvbDZVX002WTNyblI2ZVpVNm1QbzhUQlp4OExiNF9MNGpuUzhwaVEtSGMtRzVITGNaWVBTc2VXWFJuMWdoNUluY3JHZU1FUXR0U2M0OXBlMXJ2emN2TVNBQXBSSm1nNHRJdl96c1VvM0E5RkppY1c0OW9xZTlwOWpzZnVu?oc=5",
-      "sourceLabel": "Google News — AI copyright lawsuits",
-      "sourceId": "gnews-ai-copyright",
-      "pubDate": "Mon, 14 Dec 2026 15:36:14 GMT"
-    },
-    {
       "id": "gnews-ai-insurance-0-aHR0cHM6Ly9uZXdz",
       "title": "Strict liability and mandatory insurance for AI developers could improve AI safety - Brookings",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1FPN2hCT3NYUFJZQTJsNVIyNE0xeTFGX3FjbGUxQWNEcE10QzJLcllkT08ySkh3aGRORmQzbzFoQU9sZXdpY2Z4U1ZST3RFWHh4MlhXTU80R3hzbGJBQVYtam5XQzhhLVFuWmQybVBrbThHUnZWSGgyVFhVVnhCSUVYZ2NMSFZ3ejRfLU1yNFd2WG4yM2x4QWN6NHhJaVdiNlhzUG8zQ0NBRFQya1ZWMlF5TWpSZXlmU3c?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
       "pubDate": "Wed, 09 Dec 2026 20:21:37 GMT"
+    },
+    {
+      "id": "gnews-ai-copyright-9-aHR0cHM6Ly9uZXdz",
+      "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
       "id": "gnews-genai-litigation-2-aHR0cHM6Ly9uZXdz",
@@ -273,7 +273,7 @@
       "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-insurance-8-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-7-aHR0cHM6Ly9uZXdz",
       "title": "Redberry launches liability insurance for AI agents, priced according to individual risk - Reinsurance News",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzBvN1k4aS1xa01SeGZKU0hOZm53a0wyX2N0YV80VXFZVGU3azhiRHN0UUhtaGlabEtkZ2ROSVRyaGgwNGozU19wV2RibHduaEdoTlRzUXdGem0ycEhyMnRGdkhpa25CdDFMcGgwZjFzUGUzQVdSZ2ZHNFc0YzRNMHB1SWdXSVdIaTNHeVVtSGR1QzZhQ3lVaXhfM3NzV3B3UUZCV0UyUmFVODFkeV9fTWpaSHlYaUQ2?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -281,7 +281,7 @@
       "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-genai-litigation-10-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-9-aHR0cHM6Ly9uZXdz",
       "title": "Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber - IAPP",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXZDcFV1OVY1YzBqVUN2VjdHdWNfZV9JeEVxYzNyWElSY0d1U0hMdlZXVGZqMXBYTFRCZkJlcVpIZWl3MmVZdEw4TkxTVS1tbG9vZ3BNNEs0NUNBZEgzT2NrWGhWajlIX1cwRDVDekg0LWR1NGRMX0ZRdEQ0dzRFYlhKT3F0SXJ2Ynkyc2Zkb0w4WmtkOWRvbUJVME1va1FVc2dkcXlJbVBTUXd2Wmt4SFhnRWc?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -297,7 +297,7 @@
       "pubDate": "Thu, 03 Dec 2026 13:13:43 GMT"
     },
     {
-      "id": "gnews-genai-litigation-9-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-genai-litigation-10-aHR0cHM6Ly9uZXdz",
       "title": "AI chats in litigation—why marketers and agencies should treat prompts as potential evidence - Ad Age",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE52cGhtOS0zTC13QXJIeHNjWmFZNTZBLUlDUzRzdjZvZHRiRkpSZTJlcmhzT1FxOU5jeF9LcHgtaUtzcDFpOEZ1M3RwRF9wekxpUGE2REJIZ2NCWk1HajZZOUg1ZG9NS3hyM3RxbG1qS191bWw3NWZLV2U2VWdqdFVOU2Y0ck13LWZUMVh2OEZrQQ?oc=5",
       "sourceLabel": "Google News — Generative AI litigation",
@@ -313,15 +313,15 @@
       "pubDate": "Wed, 25 Nov 2026 04:57:34 GMT"
     },
     {
-      "id": "gnews-ai-insurance-11-aHR0cHM6Ly9uZXdz",
-      "title": "AI Liability Insurance Expands as Healthcare Faces New Malpractice Questions - Telehealth.org",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbkZoX3lwZ1ZjWldYS18wdTNMdGFoWnliNkRVdU9EZ2g4RHA5ZkhBelBsRmRNSmpTZHBpVy05N0hvWDJrS3NWNGlOM1l6bWVaNTNBcmZSRXRESmJhVlFBajI2TkJaeUhvWW1nTnRIaWJFOTNsbmIwZ3l0NFlMZmlTY3ozMTBuRjhLbTFqYU1WRHNWR1E0cC1YempwTmhiWVFDel96SlJXVlA?oc=5",
-      "sourceLabel": "Google News — AI liability insurance",
-      "sourceId": "gnews-ai-insurance",
-      "pubDate": "Tue, 24 Nov 2026 12:03:28 GMT"
+      "id": "gnews-ai-copyright-8-aHR0cHM6Ly9uZXdz",
+      "title": "Third Circuit Ruling In AI Copyright Lawsuit Rejects Fair Use Defense - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWDZrR2I5WXRQWWdTazBmWDMxYjFZeFdkN1JpV0sxaUxSak9qcXlYaEs1cHNJX19Gd1I0WF9XVHoxRmRwcnhuLXR4Wnc4amtZOG4wSExqRUtwa25PRTZLUlBfbi1lbGNHLXJfcklUSnl0aVpSTTJJSldicWJCdDBlblM1d0dpaGJnNS15anM3eGhVRWJyNlFvb1hSaVRieXNEWjBPU2VSOElpOGNWMnB1Ym1UUW5nWlpicng0UGsxaTRfRHRiemYtNDlURjY5S0dKeW93aG5KaFBJakk?oc=5",
+      "sourceLabel": "Google News — AI copyright lawsuits",
+      "sourceId": "gnews-ai-copyright",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1797559274257,
+  "fetchedAt": 1797581718019,
   "errors": [],
   "sources": [
     {
