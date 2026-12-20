@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "id": "gnews-publicity-ai-9-aHR0cHM6Ly9uZXdz",
-      "title": "George Carlin Was Funny – Copying His Likeness AIn't – Estate Settles AI-based Right Of Publicity And Copyright Claims - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPcjdOalBMUGdMQVZ0dHNqVVAtVmh2em5IMlV5YzlBTV9IOXJ3dWhzOGlwVEx4TDVsWVViTGFpaVBZdnFSRHRVTmZLZHVHejh0djJNUUZ1d29fM2trdjlzaVZCakk4Zl9KS25GdnRFRmxSMzRYQ0dQQlROTXcycmtmOW5JeDY2T29kUTZSWkNZZmJwbndCMUZtNVV5T3pKYjR2bGV2RENlUURpVlNvRkVUZ1pXTkNhTHRLZG1UeXBndVJNSVllcWRNNXhuclE1WlZldXN0aTNQYU5DZXNIVEhYb0kzT1EyOHBHVFdBQUVRNW40OXkyNzNPTUIyT045QXMtNFFZRE4zYnlpTVV0TW55bHlFcjdxcU5KVFpwM2VhU0dYbUdycnAzYlcxdVFoODFILXc?oc=5",
-      "sourceLabel": "Google News — AI right of publicity",
-      "sourceId": "gnews-publicity-ai",
-      "pubDate": "Sat, 19 Dec 2026 01:52:41 GMT"
-    },
-    {
       "id": "gnews-genai-litigation-0-aHR0cHM6Ly9uZXdz",
       "title": "Litigation Minute: State Generative AI Statutes And The Private Right Of Action - Generative AI Series: Part Two Of Three - Legal 500",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTWVuWGlLb0JDQUNnbUs1ZC1CZU4ta29PUHdpUEg3bUhqR3U2NDB4akc4NzVMdERWcEd1QW5uelByUjQ4aTZmaDBTbTB4MUt2SHBEYkRKdHNiam1oUGR1SFZtZ3ZsOTFQMFJYa2FoUnpMZURIYkV5OEhSUXF3T3NwMDNnS09rR0o5Vl96UWdmZ3d4UklIZGNoU3oyWjhOeWJaN2FRZXgwX3pOYnZPcGxVNC1rakV4RE54UzNDYmlTZGJzN01od29MMmNrb25vaDYydVRwa2pHc3dmYno2TW5VUkQ2OVFlRmNmQjRkYmpPeDEtcF9ZTzE1WkhlMWJrc2ZjLXR4Q1VhRjRxVXdK?oc=5",
@@ -25,7 +17,15 @@
       "pubDate": "Fri, 18 Dec 2026 20:51:57 +0000"
     },
     {
-      "id": "gnews-ai-insurance-2-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-publicity-ai-8-aHR0cHM6Ly9uZXdz",
+      "title": "AI Deepfake Bill: Senators Contemplate The First Federal Right Of Publicity - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmJ3MVEyYWdxSlp6UkR3OW1FWDN5NmdQVWxzMFBpOTlObXdYZ1BMX085Rm9hVkd4TlZrQU5JbnZPa0VXUlJxUlgxUWRDSkIwenItenZMc0cxbVFqYllYWmdnSWxjQ1F2OTMza193d2dCT21SNTlKZ1p3dTRqX3Z1Mk9WRzZ4Z1BvVzd3VHpuR2xGS1ZFd05TcGdQUy1IN2ZQV1JhNGV2b0NIN2xpYzdUWGs3aUYyX2RmbFp5VVc1OTFrQ053bHZyZHlxWFVnaWdiY0Q4?oc=5",
+      "sourceLabel": "Google News — AI right of publicity",
+      "sourceId": "gnews-publicity-ai",
+      "pubDate": "Fri, 18 Dec 2026 19:21:54 GMT"
+    },
+    {
+      "id": "gnews-ai-insurance-3-aHR0cHM6Ly9uZXdz",
       "title": "ANALYSIS: AI Indemnities and the Insurance Coverage Gap - Bloomberg Law News",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdmFzMFdDWDNDM21JWDFqbmxieEplM3JEbE9UWldTc2Z4TW9zbl9DamZkcVFnRmZ5M1lYN0VSY1NoRTlaTjNXVzZ4YTFJR3NXQ25HWUxxNXFLLTZhSEVDdmZ6ejJuUkpnZGZCWTByMWQzR0Y0RnhIZDZOR0ZYbmk2MmQ4bVdPamFRY1ZIWUdNLXNMY2Ywcy1ydndZTTJIY0lqN0F0Q0p5bElvalk?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -177,7 +177,7 @@
       "pubDate": "Wed, 16 Dec 2026 10:58:24 GMT"
     },
     {
-      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-6-aHR0cHM6Ly9uZXdz",
       "title": "Redberry Launches AI Agent Liability Insurance with Risk-Based Pricing for Individual Deployments - Cybersecurity Insiders",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaUVyR3F6Z1BCcUQ4RHZERi1FU1ZwcW1hVG0xT0RNanFsVmhPNDA2SHYzQnk2RnhGcjFGaUdHRDMydkdrazdJQmFNTUZxcDA5REV5NC1HRk5CUDlBRm9GREJaY0lNZXFPSkxFaHdTNEFQN084WU9ERUd1UDROZkpfWXJ3MFhhT2dFZjVuUDlFMnNDUG9VSXNtaThibUcwaG5wOVIxaFUtTkJDX1lZX1dvQnl1Q013ZUdZWjhGTkp1ZXdpc2VPUHZON1VXUE50Z0NEOTY0?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -217,7 +217,15 @@
       "pubDate": "Tue, 15 Dec 2026 17:13:22 GMT"
     },
     {
-      "id": "gnews-ai-insurance-10-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-2-aHR0cHM6Ly9uZXdz",
+      "title": "When the Bot Breaks Something, Will Your Insurance Pay? - JD Supra",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUE5GbFFLdWxNdU1kM0haSlRpWDZoVHJWQVhMOFBkeXJyR3NaaERydmotNEpQRTZNY2NPcVY0bG1ncUd6WEZ5OF9DMzJRRWNMX0xQSUZibmtOeW1ONEloRkYtTFAwcmRQdHkwSE5lbjA2b0gyc1pEQTZWNFBEOG43LWdYSzFYeXpPMHc?oc=5",
+      "sourceLabel": "Google News — AI liability insurance",
+      "sourceId": "gnews-ai-insurance",
+      "pubDate": "Tue, 15 Dec 2026 17:13:02 GMT"
+    },
+    {
+      "id": "gnews-ai-insurance-11-aHR0cHM6Ly9uZXdz",
       "title": "Ollive AI Launches Insurance Layer for AI Liability Using OpenAI Decisions API - FF News",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOFVkUDBVN2laX2R1blVQLWk3Q0ZtcEVha3J5aHNmQ2h6RmpqWXhxUXdXWTh5OHo4VG5SaHg2WWhZQU44cTNYRU52c0NNbUJ0NjA1MXd0MTk4UUF6YTdibXhXamZKenJmb2tSQjJVOG9lNVlBSHlhWjAwbk56ZXd1MWM1YUo0Sm9fUjlDUmE3Q2h0cUJaaTc1dWZZRFpLQQ?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -225,7 +233,7 @@
       "pubDate": "Tue, 15 Dec 2026 16:59:54 GMT"
     },
     {
-      "id": "gnews-ai-insurance-3-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-5-aHR0cHM6Ly9uZXdz",
       "title": "Frontier AI Liability Insurance: Can Insurers Manage Catastrophic AI Risks? - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55OFYwWUc3clhQamxsT09qdzNoazUzNFVMYkpMV1dDWS1GQmdGQkNKdWVEbVcwUkVFYkZjOWVpZjlYekZiT0xsQWNqTnZPQ2pJblptWnQ2QXFOMzhiMFhMVWQ1aw?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -273,20 +281,12 @@
       "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-insurance-11-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-10-aHR0cHM6Ly9uZXdz",
       "title": "Vet AI ‘like a new employee’: Claims chief flags small business liability risks - Insurance Business",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0xabUdwcEp5VE45ZWpBUFQ2aWhKUGFHT0FOOHpXcC1iYnB1cEM5Y2trWGJHUDBVSjNhZjViT3U5SmlWbm5KeXkxc0dTTWtMNXFXano0NDcwcEdvRnlsTy1ycnVUbW9LNE5Fb2NGYnFBSmx2Y04yNFdFbmROZVZmY3JBX09UNjFNaGVjaTFGV0FQTFRFN0QyU3hvQnJjeU5rb3BMaU1KeVV4bDU2OVFUQlZNYVdRcjB4TXRXaWdLTVg1SjRWMkJ5eU9rVFI4cU1OUjJz?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
       "sourceId": "gnews-ai-insurance",
       "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "gnews-ai-insurance-6-aHR0cHM6Ly9uZXdz",
-      "title": "The AI Exclusion Wave: What Businesses Need to Know as Insurers Redraw the Lines on Coverage - JD Supra",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLVp1ZkpuVTNXa29hSWtiWlJUVGUtcnl1QTJoaWpibE5fQkY1Y05tZ3JZTzhJWWo3NTZkS2VoSE0ydTBLdWd0U2w0Vk1DOElTQnN5MDNybmg0X0NpUFFrTGIzTmZCcHY4dzRCZm1wcV9lRVpBZmRDaWI2U0Q0S1FwaFg3VHVfWDg?oc=5",
-      "sourceLabel": "Google News — AI liability insurance",
-      "sourceId": "gnews-ai-insurance",
-      "pubDate": "Mon, 07 Dec 2026 14:33:15 GMT"
     },
     {
       "id": "gnews-ai-copyright-8-aHR0cHM6Ly9uZXdz",
@@ -297,7 +297,7 @@
       "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "gnews-ai-insurance-8-aHR0cHM6Ly9uZXdz",
+      "id": "gnews-ai-insurance-7-aHR0cHM6Ly9uZXdz",
       "title": "Redberry launches liability insurance for AI agents, priced according to individual risk - Reinsurance News",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzBvN1k4aS1xa01SeGZKU0hOZm53a0wyX2N0YV80VXFZVGU3azhiRHN0UUhtaGlabEtkZ2ROSVRyaGgwNGozU19wV2RibHduaEdoTlRzUXdGem0ycEhyMnRGdkhpa25CdDFMcGgwZjFzUGUzQVdSZ2ZHNFc0YzRNMHB1SWdXSVdIaTNHeVVtSGR1QzZhQ3lVaXhfM3NzV3B3UUZCV0UyUmFVODFkeV9fTWpaSHlYaUQ2?oc=5",
       "sourceLabel": "Google News — AI liability insurance",
@@ -321,7 +321,7 @@
       "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1797716610141,
+  "fetchedAt": 1797725171657,
   "errors": [],
   "sources": [
     {
