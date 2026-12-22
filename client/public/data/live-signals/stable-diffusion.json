@@ -23,14 +23,14 @@
       "pubDate": "Tue, 15 Dec 2026 16:13:25 GMT"
     },
     {
-      "title": "🤖 AI trained on Getty’s photos. Getty still lost its copyright claim (here’s why) - LittleLaw",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcV9nN1hMTjhsb1RnTnNjdkNoTlFSN1ZNN3UzZUZOdHN1UFJPNXE2Wk55RVZwZGdEcktUam0tbjRTZnctWHRDSlF6am1Zc055eDc5Z0c5QmF4d2JBTEVGY2x3aHBwc2o4WDBoYmdINzJieEsyZXo3b19RRjFxRk96amR2WmVfMTk2VXQ1bnVsSU9RaUhzOGtnMlVYVk9fZng0dmNIYg?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 13:21:00 GMT"
-    },
-    {
       "title": "Getty loses UK appeal against Stability AI over Stable Diffusion downloads - PPC Land",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUJxU2dSLVlOaEUybzFrNFY1YVJPZVpETG9aaXoyaFdva3lHRExfSVkxM1Q3LU5zTnFpUmRoVWdaUU5pWWdoTy1qclZ5aGdOZnFZQjJsV2ZXMUt0MnFWN0hXenJFeWQtbnJHSHZwcFQ5QzBXYi1tN2x6eVZmVU04UHZ0N3Z3T0xvZTE1bjB0M0RYcFdST1FR?oc=5",
       "pubDate": "Sat, 12 Dec 2026 10:36:53 GMT"
+    },
+    {
+      "title": "🤖 AI trained on Getty’s photos. Getty still lost its copyright claim (here’s why) - LittleLaw",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcV9nN1hMTjhsb1RnTnNjdkNoTlFSN1ZNN3UzZUZOdHN1UFJPNXE2Wk55RVZwZGdEcktUam0tbjRTZnctWHRDSlF6am1Zc055eDc5Z0c5QmF4d2JBTEVGY2x3aHBwc2o4WDBoYmdINzJieEsyZXo3b19RRjFxRk96amR2WmVfMTk2VXQ1bnVsSU9RaUhzOGtnMlVYVk9fZng0dmNIYg?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 13:21:00 GMT"
     },
     {
       "title": "Getty Images Loses UK Copyright Appeal Against Stability AI - Hackread",
@@ -43,7 +43,7 @@
       "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1797901277544,
+  "fetchedAt": 1797924805857,
   "errors": [
     {
       "source": "CourtListener",
