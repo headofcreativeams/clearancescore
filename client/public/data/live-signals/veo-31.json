@@ -8,7 +8,7 @@
       "pubDate": "Sat, 22 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "Google's Veo 3.1 Lite cuts video generation costs by more than half - The Decoder",
+      "title": "Google's Veo 3.1 Lite cuts video generation costs by more than half - the-decoder.com",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXQ1dHVrUndEU090eERLaTFmbGJLbDhENEgzV0FyT284dVB5VXRyOTFScXhJcXVKaDRRZVhpNEdsd1pxaV9XbnBzYzQybGt3dmtxNDJKOEd4OEZkM2Y4SmFiODJLaG5LWEJxelZpSmx0MWdVRThNTlRWVjBrbHNpYmJXUUdDWVRlYWtfa09UX2tHSENQbHc?oc=5",
       "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT"
     },
@@ -21,11 +21,6 @@
       "title": "Seedance 2.5 vs Veo 3.1: Which AI Video Workflow Fits Music and Entertainment Creators? - The Hype Magazine",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdFVLYWMwRTV4RVk2UWE2bTFqY3hLMmJpYTJmdmVybkROMnRhRkFLQ2hpUHJLaExZZjMwVFFEeFdEZXFHZjhNNXNBaUxwRHZCT043eWQ5azJBOUNZQXQtMGhOa2lURThrWHVmZHdiQ283REdfLU9BZEEyU0xCOTRfTHAtcmkwdG1OZUNkaExqYkNqTVdURFhtbXFiRE9tT3ZIVFlBRUhUSFUyQjlNRmozN1hnY29QSFlNUEhWRkVTay02MTh3UUpHZg?oc=5",
       "pubDate": "Wed, 12 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Veo 3.1 AI video generation is now free for all Google users - Chrome Unboxed",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTEhIUHNwMjNBZzAxRXVMUWlya081UFRYSUZMSzBpa21XU1B5S3Z5MnBRaUQwZExLWEFidEtjd1A5cEliN1JUVXRrRUc0X21lVXRlMVdGZjA1cC1TNUpWbXhGRzMySEQ1UU5pZHV2dmhhcmV1XzN2NGV4RTZBWm8xYWpSTHUxVVNLeXNTcVJfcnY?oc=5",
-      "pubDate": "Fri, 03 Apr 2026 07:00:00 GMT"
     },
     {
       "title": "ByteDance Seedance 2.5: Native 30-Second AI Video, No Stitching Required - Tech Times",
@@ -41,9 +36,14 @@
       "title": "Google releases new AI video model Veo 3.1 in Flow and API: what it means for enterprises - VentureBeat",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzZ0YUN1X0ZVUkhTZlloVGVLaUNnTTJpbS1MZzRmb292azVQNDdYWHlJekJtSFRUWjRDcUFXYnZscVhkeVZCQ1pFVF9feGZsYUZVZTlGUTcxVHlfQzQxSmhsY3VjNFhkVktwVTdTdVJ1WTNiV2VnUE10LWFXa0VZdDhycFNtVm1mczdxMldZQmVLdFF0QUdaOUt2V2doX1g4RFJBLS1kakxWbl9qLUhxTw?oc=5",
       "pubDate": "Wed, 15 Oct 2025 07:00:00 GMT"
+    },
+    {
+      "title": "Google Announces New Veo 3 AI Video Model Amid Sora Hype - CNET",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTI4T2dBbHE5Z2xILTVBRU9jUVBEdHNFUTFQWDBCbkFIWXNiS2dYX3NKM2Jic1lBMGpUaVJPU3gxVGR3ZXZkTzdIX2oyZ3FnR1ZJT3pVMUhab0pOTmYyYXdoSUlDM0RjaTNRbDk1QlhFb3B3TklEcWlGci16OWRoQ2dIV1AwdEdDQzV2UWNEd1praDNhSEhNVTNYaUtyU1NqLXZjQlI1dGU?oc=5",
+      "pubDate": "Wed, 15 Oct 2025 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1797878412868,
+  "fetchedAt": 1797901278465,
   "errors": [
     {
       "source": "CourtListener",

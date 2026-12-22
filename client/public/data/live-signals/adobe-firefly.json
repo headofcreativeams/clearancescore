@@ -43,11 +43,11 @@
       "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1797878411653,
+  "fetchedAt": 1797901277096,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "This operation was aborted"
+      "message": "HTTP 401"
     }
   ]
 }
