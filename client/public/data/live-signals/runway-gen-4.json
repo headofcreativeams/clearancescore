@@ -3,6 +3,11 @@
   "caseLaw": [],
   "news": [
     {
+      "title": "Baseten Adds Runway’s Gen-4.5 and Aleph 2.0 to Dedicated Inference - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkF0VEdHdThGUVMybXU0OVBCb1EwTGhfWjdjR0FJN1JRa3pnbk5oSnJ6U1hVRzhQWUlCLVNrNWw5ZXRjM0VaWWtpdktqYThLVWFVV19oaFRYcUZPN2l0eGt6TEhPcDBNSlZLSVFENG54Z0lTczhWS21vXzJ0dkVqYTNBeEowQlZfZDVRWFBVaUo?oc=5",
+      "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "I compared Gemini Omni's new video tools against Runway and Veo; only one won me over - Android Police",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWlwelZHNFRnTGstRTk5Z2JJRzlVRFNxajhrWE5yZ0NoanlnVWFlaEJYU2Q3bi1oeDRGc1NjZmQ5cjkyQVJwVjJSSG1reHBHem55akVsQTJrZGNEXzVET3VNVHZRMjU3SVM1eTVxTUxXV00xVWZRV2RtMTVJYnZxNDlhQTB2d2NtLWRLTjV0MA?oc=5",
       "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
@@ -16,11 +21,6 @@
       "title": "Kling AI: Next-Generation AI Tool at Artlist - Character Media",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JN21LdlhHbnYzVGVtLTJ5anFMbmZmZkpmT2ptZ3ZUZi1iLVdHUnRyTUlEa3FTNTloRGlCWUxkeFVrQUR5Sk5qRFZIN0lnQ00xbE5vZ01GVEM4eFpwWDZmZTBEa1g4N2JIM2pGalB0dUxaUDdvMzQ3eVJHVQ?oc=5",
       "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Free Image to Video AI for 10 Seconds or Longer - Yonkers Times",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qR0hDNkY5ek9YRDdSM3lsX3JJNU5naldDX2pwdHVTYURROHVTMml1RHVqTUw2MFpjMWFfaG1KX05kVW5WMTk0YlRhVHFGUGJ0b0RQQ2ZNT0RoWjhNRlNJd25NYmRwMmN3YnphZHpBVk5oZE42US0xWXdTMVEydw?oc=5",
-      "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "Runway AI Gen-4 advances video consistency - VentureBeat",
@@ -43,7 +43,7 @@
       "pubDate": "Tue, 24 Mar 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1797952734866,
+  "fetchedAt": 1797973194047,
   "errors": [
     {
       "source": "CourtListener",
