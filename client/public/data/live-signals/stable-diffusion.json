@@ -3,9 +3,9 @@
   "caseLaw": [],
   "news": [
     {
-      "title": "AI And Copyright: Getty Fails In Its Attempt To Block The Importation And Use Of Stable Diffusion AI In England And Wales - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQY0RwRlc5NXR2Qkl0NUVpNW1lZXBub3paY0lRSUdjUTdqZUc1SUZ3MVVITzdBdTk0cFR4anhNUlZXVDZMYnkxZEUwUWtpR0EyYXBPMXh4eEUzZU5lbm1meUZkZlJreXdyTTQzVW1LZEUyNHcxamlsU2hYQldhWDhKeFdpMW1VSWNibkFybU1rZ044MHhocFNSR0hDWERiTnhSQk9EVnd0RWNTMUtoRTJGdW9PaWdPcE8xYjFzUThrM2hPLXVqRzdwazBBMGp1ZTB5TlU5RnJXUkJleVZiUTBwd29PMDV6SU45UXVaRzQtZlNFM19VZFZscEd0TDd3WktjVWVocVllSjk5SzNJX0VYSnBRdklpUFlGV3BQdGFKV0Q?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 15:26:18 GMT"
+      "title": "AI and Copyright: Getty fails in its attempt to block the importation and use of Stable Diffusion AI in England and Wales - Herbert Smith Freehills Kramer",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ0FpdkZZZkt4U0lqY0hMeWhMdE5mSDc5Vm1ZZDZ3LVpjaWhmbTdSYVlSVVhVQmVlbDI2Ty1KOGQ5Z2hlbnFmUXVOakkwV1dRN05yUzIwNXFyRTVwZzE0QXNPTld4QjNnZWl6RGhJT1Z0aW9NWUQ2UFlXc3l1RUYwZ1FHOTFnbXROSU1CVHFhQkRiV3d3UjdMbm1Dc3AyQkNSWEhYcjNZalJGRWFhdklsbFZUZl9hZFlpQkpRRGdsR3NRTXhxR0Jtdk10NEhYNVNHMVZxUnZVSFNTem1VTnl2TFhxeFVGQmRHbU5PS0Y4WlVlR1ZwMWc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 22:27:04 GMT"
     },
     {
       "title": "Getty Images vs. Stability AI: copyright explained - Winston Taylor",
@@ -43,11 +43,11 @@
       "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1797988407148,
+  "fetchedAt": 1798010305820,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 405"
+      "message": "HTTP 401"
     }
   ]
 }
