@@ -8,14 +8,14 @@
       "pubDate": "Tue, 22 Sep 2026 18:07:05 GMT"
     },
     {
-      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date - The AI Security Institute (AISI)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2M4VkZieDcxTVVJc1JBTERlR0lHVDl1bllGeVN1ejhFNEM1NzFLREtfam9lTWQ3TlNnQ1h1SThPUndRUjhxY0pEV1Z6Zy1XMDAtdER3eWZNb1BweFJCRFB3Yy02Z19EanZKTGhEeE9KTEFjYkNSWE1laEk2aGUyQWs2V2VQNlYwZzBFUDZ5Wml3c213Z0k1OU90emZSQ1R6RGY4QzI4XzlnVDZ1?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "OpenAI’s GPT-6 Sol doubles its accuracy rate – for half the cost - ZDNET",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfanMweWU2N1p3WTJOcC1WRVhVSG1xdlVXTFJXV3BqYUs1dVBXWnVOVHRENnhQOWFfOUlSRG5aRU9ob1JJcGo3RmtZd3gxZmtSQy1MM3Z1dDdxaWdXWHpXS0JWQmZmWmFmTW1QbVUwMjg?oc=5",
       "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date - The AI Security Institute (AISI)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2M4VkZieDcxTVVJc1JBTERlR0lHVDl1bllGeVN1ejhFNEM1NzFLREtfam9lTWQ3TlNnQ1h1SThPUndRUjhxY0pEV1Z6Zy1XMDAtdER3eWZNb1BweFJCRFB3Yy02Z19EanZKTGhEeE9KTEFjYkNSWE1laEk2aGUyQWs2V2VQNlYwZzBFUDZ5Wml3c213Z0k1OU90emZSQ1R6RGY4QzI4XzlnVDZ1?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "OpenAI officially launches GPT-6 Astra: How to try it - Mashable",
@@ -43,7 +43,7 @@
       "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798095900709,
+  "fetchedAt": 1798123863329,
   "errors": [
     {
       "source": "CourtListener",
