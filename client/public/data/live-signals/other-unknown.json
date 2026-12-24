@@ -3,6 +3,11 @@
   "caseLaw": [],
   "news": [
     {
+      "title": "UC Santa Cruz historian uncovers unknown lawsuits against William Shakespeare - UC Santa Cruz - News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzFFY3J1c2NmSDU2WG1ieTZzRWppdWNHdWZZV0lHSTlsOEVHZGpSV21rSDBWWFFpYXBEYnh0YWQ1Ty1DdXh0cWQwWEExZktxWmJuaVNWOXplRzBsajNlREVyM3NvbjZnakVUMHdOdmg4a0djRmRudG45aF9IbHVGbFBicWdubU4waG1TT2VMYUJnR3pNdjZldnRqZkFtMW9pYmhkRVdtb1FyY3hF?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 02:29:51 GMT"
+    },
+    {
       "title": "Pennsylvania AI Ad Law Takes Effect: Brands Can Be Liable for Unknown AI Use - Tech Times",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1lMSnlrbWJPSGh4bEJLYmF1bjlLZlNnNUZKRVYxOXpNdUhhekM5YkdKMVNZczNQY0JzRUJQYWg1ajZkdkdHN3hUZkRDLVFEbnlURzBBZDFYRUlIZHhpRUk0MjY5UVJ4a3hJSnp3TE9haTExenIzUG5yUUpFd2tSUUhQUEN1T3Z0RWRQOXFkYWk4OW80Z3lUMDJoR0JfUUN1akVkcERuaXBRSnZUM2RoS0pCSXVib21RX2M2WVN5M2c?oc=5",
       "pubDate": "Tue, 22 Dec 2026 14:01:01 GMT"
@@ -36,18 +41,13 @@
       "title": "California sues OpenAI, seeking court-ordered changes after the Hugging Face hack - WKYC",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMGtaUVVwdXY2TkJucnpzMHltYmlvX3BtaTJ2VnBZQnhoTVR0dTZfYmRFTGpqYnZva0hBTk5ndG9ESDRmcDZBTWQwM3dUUjdNOHVoZ1I1RGFZRlE0Ml9xTW9rb1dyZHE4dTZYM0ZIWE8tZ21vWVVGZHlIR003Y3NVQUt3ZF9zdjg5RHZPaFJEd0Y5QkZ2YjZPWWozZXU5cTlqZksxZURuVllCSUpUaFVyY3lWOHpVVVZ3REc1aWxxVHozMkpQWGRZOWpIb0xDWnFNbzhEQVZ4N2VkblRtcGlQUTF1VVcyT3ZLbjhnZXhvYnZrZW50b0FLZFlmZGdTMDlBeFNmNlY4ZUh1UQ?oc=5",
       "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "After the Cancellation of ‘Call Me, I'll Hide the Body,’ What Comes Next? - Publishers Weekly",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdENnbVVFMjQ5Qnk1WHkzcnhvYU1idlJWUlBuVlI1VE5wLUp4cjhfZ0pjOTFDLWgxNFhBTDZHWFNOVmtsVFNnSzhvcVVCUllnQnpYUzladlFuM010S1Y5Zlh3MjZQZGkzZE9LRHlhY3laZzcyb2Mwa2tZRVQwS2h0WXFrY19yN2UybWpSYzJFMEVxTmwweWg1ZmVXWlRwRHh0cXVySFJhU0hJWGh0Vll4ako2R0JjbGNkTGdnV244VXEtcXZNVW16ekxsdnFGczl6RXVVWFZnLWY0YlBaMVZQY1JBMFBDREEwc3ZYM21sazZMRHBv?oc=5",
-      "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798058655938,
+  "fetchedAt": 1798073680670,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "This operation was aborted"
+      "message": "HTTP 405"
     }
   ]
 }

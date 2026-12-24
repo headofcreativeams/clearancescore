@@ -33,9 +33,9 @@
       "pubDate": "Mon, 02 Oct 2023 07:00:00 GMT"
     },
     {
-      "title": "How to Use the Dall-E 3 AI Art Generator to Create Stunning Images From Text - PCMag",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmaVdacm5URjBidS1zbkNIQ3lhN29OdEtzY2ZYYnR3VTFaR2c1VTlQVEhBV2JfRFBoUWNXU1pVQlJEUzZVQ3lHaTNoSEZvQk8zLXJoVFZiTWdyRVVjXzJPU3dOc0diQlcwWjFNcDBtb28?oc=5",
-      "pubDate": "Thu, 15 Aug 2024 07:00:00 GMT"
+      "title": "Generative AI Has a Visual Plagiarism Problem - IEEE Spectrum",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tclVrUEVCVVNCUTZyUlNrdXpVT0U3ck1Sd2VJLTdwbVV0M0Q3QzgtbGtNckRFWlB2dmEyelExRmN6cXJndWJzNXFFQV9WZVl5clhILW4yUXQyUQ?oc=5",
+      "pubDate": "Sat, 06 Jan 2024 15:04:37 GMT"
     },
     {
       "title": "Here's how to use DALL·E 3 the RIGHT way - Creative Bloq",
@@ -43,11 +43,11 @@
       "pubDate": "Fri, 30 May 2025 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798058554976,
+  "fetchedAt": 1798073678509,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 401"
+      "message": "HTTP 405"
     }
   ]
 }
