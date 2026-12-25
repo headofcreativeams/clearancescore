@@ -43,11 +43,11 @@
       "pubDate": "Thu, 01 Feb 2024 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798144122315,
+  "fetchedAt": 1798159020423,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 405"
+      "message": "HTTP 401"
     }
   ]
 }
