@@ -18,12 +18,7 @@
       "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Free Image to Video AI for 10 Seconds or Longer - Yonkers Times",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qR0hDNkY5ek9YRDdSM3lsX3JJNU5naldDX2pwdHVTYURROHVTMml1RHVqTUw2MFpjMWFfaG1KX05kVW5WMTk0YlRhVHFGUGJ0b0RQQ2ZNT0RoWjhNRlNJd25NYmRwMmN3YnphZHpBVk5oZE42US0xWXdTMVEydw?oc=5",
-      "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Runway AI Gen-4 advances video consistency - VentureBeat",
+      "title": "Runway Gen-4 solves AI video's biggest problem: character consistency across scenes - VentureBeat",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQXJBeXZwdWdjYms3V1RHNDh5a1lfZmVuU29aYWpOOU96YjZ1TVRVRVo0QXYzdTUzYmRJN1dyNDlaWF9TU2NwdGZDejI3aUlUS2Q2Y3FKYW9sV2g0Ni1idUM0anpFVWhDd0I4TEJfNzlBTUF5cHQ1c09CMXNXQ21veDg5clZFX1VkTFdLNEZsN3hENGNzdVBkX001VWlRR0ZuYXF1d0VTQXB1NHJxREhVNlNiNWJVYmFPemdLbWNiS20yRlJ0ZUZGUw?oc=5",
       "pubDate": "Mon, 31 Mar 2025 07:00:00 GMT"
     },
@@ -41,9 +36,14 @@
       "title": "AI Video Generation in 2027: Complete Guide to Sora, Runway, Kling, and More - explainx.ai",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOFNtVHBJRFo2Z1ctMXpTdUgxc1hXQm16VkV3aXh0d3ZyQ2VrNEFyd0JMdjlUV2QwSXU0SzJxbFVMUkZWaVZDQ2gtaDhib0czUXdWUGdtNTJKZ25pbGR6N1N4bkJZXzlDMFBfaHVHRTdxUFgta2V3NUxtQjVlV245S2dGNE82OHJWNEE?oc=5",
       "pubDate": "Sat, 27 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Runway’s New AI Video Model Promises Character Consistency - PetaPixel",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUVptaEJEdFJOZVBJQ2ZxVE1CYWp1a1I4VXYtQm1iWEhMSEZWRWtuM1hFay1WclBISkpWX2dZa29xR0taMlN0NmRBOXM2em5aSF9LWnQ0dDg5MXR0R3N6OE8tbXRsTEFKV1BMNmJ5anBnOEszeGd2Z3BMT3BhYjdUNEM2RlU5OUlteXlYeXJfa1h6OWZlQ1J6a19VT2dxZw?oc=5",
+      "pubDate": "Tue, 01 Apr 2025 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798159022765,
+  "fetchedAt": 1798182020405,
   "errors": [
     {
       "source": "CourtListener",
