@@ -3,11 +3,6 @@
   "caseLaw": [],
   "news": [
     {
-      "title": "Top 10 Best AI Video Generators in 2027: The Tools Worth Using After Sora's Shutdown Reshaped the Market - International Business Times Australia",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnRZZ2E5bEpOODhSUWZ3amFXZElpeGpaeXVUclNURGxxUUNldUh3cU50TmV5dE5Fb2otTm1xNzU0SVJrQTlURUtqTFJPbWY4eXl4T0Z3RWxDSmFDa0hiRUcxZW9zX0FEMFlkX2hGR3FVWVk1Mm5kNXlmLWRHTWFyeXF6aGRfMXpFLUdlUg?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 16:39:32 GMT"
-    },
-    {
       "title": "Adobe's Firefly Audio Tools Exit Beta - The AI Economy | Ken Yeung",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeExNVVJJLUh4SEthNkxJdzFUSzRKbTlFOTV0QndBc01CNmVNRmdCRGtkcmpqZ3psLTlUQXJpSjlVWUlPRFJiOUxObjU4c2M4cW1yMHBNZWJJM3pvbWpMMUVVRG5ZX3cxQUUya3FLNXNuVGh3SnVLWGVIcm5IM1kxNV91TkRWdVF4?oc=5",
       "pubDate": "Sat, 22 Aug 2026 07:00:00 GMT"
@@ -33,6 +28,11 @@
       "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT"
     },
     {
+      "title": "Google Veo 3.1 will generate social-ready vertical videos in Gemini - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V0Rud0ZqYVk1d29CRXBfby02amV1Qm9oTl91Vy1BSmNTMTdwT3VlQ3BUOFJwRGVzZVZzbGFpZlFfaXpVVWNYMmpmS2tCcXRMQjRkdzJDZHIzOHQxZllxb0YtSFg2Uk9ZV29zMldTcng?oc=5",
+      "pubDate": "Wed, 14 Jan 2026 16:24:24 GMT"
+    },
+    {
       "title": "Google launches Veo 3.1 Lite, Gemini executive ‘makes fun’ of OpenAI shutting Sora - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZEtPY0JlZlJNV05fOXVoVnpSaG5Ecm5XSG5kVF91LXRsUUx4YTRUaUJGdlBIZWhHa3g2bjNTWkJFa3Q0QUdOTUZpeGQ0ZGVuclFSUHp6Q1dRZGJLNDJqbnJPZ21rMUN4dHY0QUZoV1hRRkFyS2k5MWVQREUybDNOQUR4a1RUU3RNdDZBZ0FvZENDemNvWnFpajUybUVDMmpnXy1XWTJrSl9pVE91ODNlQlg4Q3oxczdlZkJhMDZXRHNGd1dsc3k1a2x1SzhNTnhjVGRjWUp5M3g4cHdVTjB4TjFOVERsMEpJUzUzSUcwV0g5MmdJ0gH6AUFVX3lxTE03eVhlWUI3OGpiOFVCNkRLSnBVYnlFal9QSkYwUjNVTG1GSGpSS1R5dWFoWjdFWXA1UjhYOXlIaXpjbmNEeUMwQndVTV9yX05BSVJ3TWtnS0Yyb2xkVFg3M0VuRWpMVlE4bW9jSHJmT2Y5Wm5hY21CSnlsOTdiVFZwZnRHZEhYMmJPbVpIS3FQQWxGalF2WFVOMmt4RHpYRVVNZUVfdEpNN0pYemlJdVctdWpPME5vS1ZReW9pQjZ1VDNwRV9QM193YjY4My1ySVNMMXl4TDZyNm4zcmNMenQ0VmNkZkdnZWpULUZGalc2MEc4SmZDMF91Tnc?oc=5",
       "pubDate": "Wed, 01 Apr 2026 07:00:00 GMT"
@@ -43,7 +43,7 @@
       "pubDate": "Wed, 15 Oct 2025 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798333179954,
+  "fetchedAt": 1798354810921,
   "errors": [
     {
       "source": "CourtListener",
