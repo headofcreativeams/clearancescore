@@ -18,11 +18,6 @@
       "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "OpenAI officially launches GPT-6 Astra: How to try it - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQclRjZ0xlbS1mTGxpUzdrUzljUW9UcnZWNjlWX3lRS3VWb0x6aTJrd2o5WEdGMkNDNVpuR2pDTHAtSV9sc1lpX3hiZGtLNGRCN2VXTjBnY0RXeVg2dTQybWtmV3MzNWVoZVhyeTdVZkF6enZDSTB4LU51ek92dTk1U0wzRQ?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 21:41:59 GMT"
-    },
-    {
       "title": "OpenAI expands GPT-6 lineup with cheaper Sol and Luna models - Reuters",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZYd1JncUkxX2hGZWN1ZDlZdG5ERWw3bUltSHNTQm5iMW1YeWdMUVF1dmNkZWJkdHRsQVZTRnQ5S1ozUE1NdXZIYkJNVHNUbm1Pc3YtTFhyTHBLclc1LWoyWm82V2gwc3UySE9lbHdaQ29UWF9nZ0FfYk02UjNjcVBrU0ZMbmxPWUZBWW1fbmVDNTk2RGJyTUVfVHNVUk40UVY1YkNB?oc=5",
       "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
@@ -33,17 +28,22 @@
       "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
     },
     {
+      "title": "Introducing GPT-6.1 Terra - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FeXZFeG9pNFFNNEU4R0tGRjNFYnhBTWFFblE3Snp1MVJVVHJjSlQxb2s5S2FGZnRfNjlzUzkzN1JiZ2pUWl9oRTJlSl80Z0g2Zy1nekNzQ253NU13VE9zYw?oc=5",
+      "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "GPT-6 Astra vs GPT-5.6 Sol: Which OpenAI Model Should You Use? - Emergent",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRklrUkZuQnNoUVYyOF95czFFY1kyeUZSRHlSRnp4U25qdlV0WFJDZkJFVURLMk10T0ZKYnRtbnFuRC01cEdidTFwOVp4SlNpZTQzcjRGVHJJUnZlMHlLa01n?oc=5",
       "pubDate": "Thu, 05 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Introducing GPT-6.1 Terra - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FeXZFeG9pNFFNNEU4R0tGRjNFYnhBTWFFblE3Snp1MVJVVHJjSlQxb2s5S2FGZnRfNjlzUzkzN1JiZ2pUWl9oRTJlSl80Z0g2Zy1nekNzQ253NU13VE9zYw?oc=5",
-      "pubDate": "Mon, 26 Oct 2026 18:05:36 GMT"
+      "title": "OpenAI's GPT-6.1 Terra matches GPT-6 Astra at 10% of the token cost - Interesting Engineering",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYTRHSkJPYnROTjB0b1VTRU5zb1R1cW5xaHdKU2hBRUFDOHhUYWMtdkRTbmJTVjU2ZDhKci1XMXJsdk1XQ3M5QjNoYzlZMUtfLUZNUXBOYVluMFE0SVNoRktqbEhlVWdRcTZjQ0hhNUNiNmxKTnJyeWF6T2JMQ3cyUVBIanhoMnpyWXBmWFROZw?oc=5",
+      "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798354810656,
+  "fetchedAt": 1798381505191,
   "errors": [
     {
       "source": "CourtListener",
