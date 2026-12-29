@@ -3,11 +3,6 @@
   "caseLaw": [],
   "news": [
     {
-      "title": "5 Best OpenArt AI Alternatives for Video Creation in 2026 - Emergent",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EY3RoZWRXaTY3d3hsQTAwOWxZdU1sb296T3FBWHEyV2lrYXVqVjM2bXF6dXZBVWtPeV9XLVNXLUhKUklUbEowVTExN1BIM2FURTNydGVpTFlQSml0Z2c?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 14:52:04 GMT"
-    },
-    {
       "title": "Baseten Adds Runway’s Gen-4.5 and Aleph 2.0 to Dedicated Inference - Unite.AI",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkF0VEdHdThGUVMybXU0OVBCb1EwTGhfWjdjR0FJN1JRa3pnbk5oSnJ6U1hVRzhQWUlCLVNrNWw5ZXRjM0VaWWtpdktqYThLVWFVV19oaFRYcUZPN2l0eGt6TEhPcDBNSlZLSVFENG54Z0lTczhWS21vXzJ0dkVqYTNBeEowQlZfZDVRWFBVaUo?oc=5",
       "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT"
@@ -41,9 +36,14 @@
       "title": "Runway releases an impressive new video-generating AI model - TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTNSM0FJa0xTN3d3N0pYOEhTOUpNMHpZWWFzMG16QldQWktUSXZjbUpTSThxUlZXUWYtOEpaaF9TY3p0aHFXRWZOY21zZDF5Wnp6ZW01Wml6ejJ3cVA1Q3EwZVVwY2d3MVdxSnBvZjV4WVpROVZYWU5jMHI2ZHJ6b0RzeGs5ZVEtbllrZkhsTG5qOUVwYzBuaENn?oc=5",
       "pubDate": "Mon, 31 Mar 2025 07:00:00 GMT"
+    },
+    {
+      "title": "Best AI Animation Generators 2026: In-Depth Review - Cybernews",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fb2lBbFBiR1RRMGs1dnN6b082dVZyMjZ5SW5aaUJiZUF4N0lEeXFLZUNpUnJocHVKajNPM0lIUlZldjdEaF9hcXZVdWtoZkwtdzA2NlJZNlNGd3JmUTVEeGxOZjBQb19HMjF3?oc=5",
+      "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798491582894,
+  "fetchedAt": 1798515361874,
   "errors": [
     {
       "source": "CourtListener",
