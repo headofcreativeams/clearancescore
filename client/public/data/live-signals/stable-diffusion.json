@@ -28,6 +28,11 @@
       "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT"
     },
     {
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeDFrbXkxc0dfWm5nZlpfZXBUcGp6XzI2empYc1BydTlJYjctR0JfeXpSbndfa3BGX3VzU3RvaUJaaFk5OHhmQ29aRkJsSm9tU1lQNE5hbjdCeUFmc2ctdjZmSHJUc3ZPV282cnJ0M3lmbHJOc0FqVE1TRloxR3ZLenJ5UEFpY1pG?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
+    },
+    {
       "title": "Getty v Stability AI: Court of Appeal rules that Stable Diffusion model is not an infringing copy - Veale Wasbrough Vizards",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX3NuQjhwQ3p6SWl4SF9MQWxVQlhMVWc3UnJ2dGtwOTB4SldITU5odmM5VV9iWEFBME10TzRrVDhfV2VsYzVoa0R6b21DYXJoU09abjFjZjhkNXdvQ1dBTzlLZXVmcDJLbXJoaDFOaXFzUDlkMEpwZzlyTW1QaUNCbV8tQ3hpcUhLQnV5NmRiWC14RWNGYlNOLXFJdC13elVXcHFzU251UlZscDRicDNQMi1idDFPTTRSTnNKaHdNbll5RmkzaW9LTks1QUNwbEVsd1BJ?oc=5",
       "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT"
@@ -36,14 +41,9 @@
       "title": "UK Court Rejects Getty’s Appeal Over Stability AI Lawsuit - PetaPixel",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjlmWU9OdGV3VGZtX2F6ZjhvbDZVX002WTNyblI2ZVpVNm1QbzhUQlp4OExiNF9MNGpuUzhwaVEtSGMtRzVITGNaWVBTc2VXWFJuMWdoNUluY3JHZU1FUXR0U2M0OXBlMXJ2emN2TVNBQXBSSm1nNHRJdl96c1VvM0E5RkppY1c0OW9xZTlwOWpzZnVu?oc=5",
       "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeDFrbXkxc0dfWm5nZlpfZXBUcGp6XzI2empYc1BydTlJYjctR0JfeXpSbndfa3BGX3VzU3RvaUJaaFk5OHhmQ29aRkJsSm9tU1lQNE5hbjdCeUFmc2ctdjZmSHJUc3ZPV282cnJ0M3lmbHJOc0FqVE1TRloxR3ZLenJ5UEFpY1pG?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798708390891,
+  "fetchedAt": 1798737371156,
   "errors": [
     {
       "source": "CourtListener",
