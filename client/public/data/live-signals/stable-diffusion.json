@@ -13,14 +13,14 @@
       "pubDate": "Tue, 07 Jul 2026 12:34:49 GMT"
     },
     {
-      "title": "Getty v. Stability AI: UK Court on AI Model weights and copyright| SCC Times - SCC Online",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmFPZElIWnBDVUdtelZ2TWl4ZEFGYmg0cVltQktIWm1jZlljWGVtdXlwZUtsVXBQdFkwR2JUdUxFVHVPTFBCOFdWeTd4Qm9LRW5IZUxUY05CQUZhM1JCV0RNRUtuTG9MeU8yS25ERlM5OTZyX2F2TmFuNFFqcnpla1RnWWNkYkJpUFpSay1hakZqRC1YampFNVdqVUFQbFh1RWhQLQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 08:30:12 GMT"
-    },
-    {
       "title": "Getty Images loses UK appeal in copyright dispute with Stability AI - Anadolu Ajansı",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVJuRHdCblFKVEtpWlc1R3BjaC02WENlVW9IUmNvbnVMQTZfSFhRc2lzOXl2c0w4alpyVmh3VWlZN3hVZFRPZHNsQ3ZDOVgzUVdjZ1RnQUZtaFZwdDlnQWhPby11eFFSVVpxZ3p1NVVYOGZXZWNjRFVfcjA0TktodGhmanZSZUZiZkFDdGpPM3U0aGxiRGdLQldybnZKbVJET3BrcEhNcVZlQQ?oc=5",
       "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Getty v. Stability AI: UK Court on AI Model weights and copyright| SCC Times - SCC Online",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmFPZElIWnBDVUdtelZ2TWl4ZEFGYmg0cVltQktIWm1jZlljWGVtdXlwZUtsVXBQdFkwR2JUdUxFVHVPTFBCOFdWeTd4Qm9LRW5IZUxUY05CQUZhM1JCV0RNRUtuTG9MeU8yS25ERlM5OTZyX2F2TmFuNFFqcnpla1RnWWNkYkJpUFpSay1hakZqRC1YampFNVdqVUFQbFh1RWhQLQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 08:30:12 GMT"
     },
     {
       "title": "Getty loses appeal over AI copyright claims - Pinsent Masons",
@@ -43,11 +43,11 @@
       "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798804338907,
+  "fetchedAt": 1798831814454,
   "errors": [
     {
       "source": "CourtListener",
-      "message": "HTTP 405"
+      "message": "HTTP 401"
     }
   ]
 }
