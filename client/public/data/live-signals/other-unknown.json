@@ -3,6 +3,11 @@
   "caseLaw": [],
   "news": [
     {
+      "title": "Young Shakespeare Was Sued for Debt in 1593, Historian Finds - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbjJLNHRkSVVIMi1vamp5MGpYcWJGTHEwQ3l4ZEFVNE9RQmRBRzZpbWNHbjFia0FiNEpZU05PM1o1NzllMTFYRWI5Yl9iYUxldDRvVTZ0S1lxRkZFTTFETUtRQ2JxVXZIZUR3V1A4eVlHdFJYNVhFb19RRUd0bEd3a05ZNUV1TlpQMXBhX3U1U2xic1MtRUxWdDRmQV9OXzVieWZtazRuVXNaR1VyWFFGckNTWGs1Q2Z1eEZPaVc4NA?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 14:30:03 GMT"
+    },
+    {
       "title": "UC Santa Cruz historian uncovers unknown lawsuits against William Shakespeare - UC Santa Cruz - News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzFFY3J1c2NmSDU2WG1ieTZzRWppdWNHdWZZV0lHSTlsOEVHZGpSV21rSDBWWFFpYXBEYnh0YWQ1Ty1DdXh0cWQwWEExZktxWmJuaVNWOXplRzBsajNlREVyM3NvbjZnakVUMHdOdmg4a0djRmRudG45aF9IbHVGbFBicWdubU4waG1TT2VMYUJnR3pNdjZldnRqZkFtMW9pYmhkRVdtb1FyY3hF?oc=5",
       "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT"
@@ -11,11 +16,6 @@
       "title": "Pennsylvania AI Ad Law Takes Effect: Brands Can Be Liable for Unknown AI Use - Tech Times",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1lMSnlrbWJPSGh4bEJLYmF1bjlLZlNnNUZKRVYxOXpNdUhhekM5YkdKMVNZczNQY0JzRUJQYWg1ajZkdkdHN3hUZkRDLVFEbnlURzBBZDFYRUlIZHhpRUk0MjY5UVJ4a3hJSnp3TE9haTExenIzUG5yUUpFd2tSUUhQUEN1T3Z0RWRQOXFkYWk4OW80Z3lUMDJoR0JfUUN1akVkcERuaXBRSnZUM2RoS0pCSXVib21RX2M2WVN5M2c?oc=5",
       "pubDate": "Tue, 22 Dec 2026 14:01:01 GMT"
-    },
-    {
-      "title": "OpenAI Models Optimize Inference on Unfamiliar Etched Hardware - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkZCcWsyaGgyTlZCdzZDVjBqY1ZVUVpuNkotdlRnbndRWE5fYURyeGp1Z1QwNU5GUHllbmdjQW1KcHd4VmVpLTdCeTIwN3Vzc3NNOTVsY1lkQVd5eHdTRzBFLTh4ZjMtSjAxRWtGZmNMeENSOWszaUV1aHRiVzR6WFh6djB6empGNTBnMQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "LeBron James sues makers of AI sports-betting app, saying they used his likeness and nickname - NBC News",
@@ -43,7 +43,7 @@
       "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ],
-  "fetchedAt": 1798831816485,
+  "fetchedAt": 1798851265155,
   "errors": [
     {
       "source": "CourtListener",
